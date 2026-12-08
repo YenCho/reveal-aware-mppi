@@ -1,0 +1,733 @@
+{
+ "wheel_sign": -1.0,
+ "fits": {
+  "planner/braking": {
+   "rms_heading_err_1s_deg": {
+    "0.4": 1.222260531421818,
+    "0.5": 1.452291920321862,
+    "0.6": 1.68658822056168,
+    "0.7": 1.8741765618685355,
+    "0.8": 2.132833841438986,
+    "0.9": 2.1390671413540945,
+    "1.0": 2.014367103671448,
+    "1.1": 1.9913569981915138,
+    "1.2": 1.9058323133112869,
+    "1.3": 1.5881133384188018,
+    "1.4": 1.3043364468031025,
+    "1.5": 1.2296156732937198,
+    "1.6": 1.0408417313415992,
+    "1.7": 0.8849055699306217,
+    "1.8": 0.8834956776081939,
+    "1.9": 0.8834956776081939,
+    "2.0": 0.8834956776081939,
+    "0.95": 2.0748264770638363
+   },
+   "best_friction": 1.8,
+   "n": 16
+  },
+  "planner/pure_turn": {
+   "rms_heading_err_1s_deg": {
+    "0.4": 0.9445363123552217,
+    "0.5": 0.9721797622494831,
+    "0.6": 1.0013770336144523,
+    "0.7": 0.9722032837285766,
+    "0.8": 1.0009168758763676,
+    "0.9": 0.9694007873158764,
+    "1.0": 0.8273199030752716,
+    "1.1": 0.8412849113909343,
+    "1.2": 0.7988034532792796,
+    "1.3": 0.5842215873334997,
+    "1.4": 0.21339789234968096,
+    "1.5": 0.09168614246475512,
+    "1.6": 0.10045299981432798,
+    "1.7": 0.10045299981432798,
+    "1.8": 0.10045299981432798,
+    "1.9": 0.10045299981432798,
+    "2.0": 0.10045299981432798,
+    "0.95": 0.8917943993229489
+   },
+   "best_friction": 1.5,
+   "n": 16
+  },
+  "grip_only/braking": {
+   "rms_heading_err_1s_deg": {
+    "0.4": 1.4559743577230209,
+    "0.5": 1.6968531330954955,
+    "0.6": 1.91318836572018,
+    "0.7": 2.045411622569531,
+    "0.8": 2.1762519910153073,
+    "0.9": 2.1644615924902513,
+    "1.0": 2.073169843701188,
+    "1.1": 2.018449613458631,
+    "1.2": 1.886122767150336,
+    "1.3": 1.660970170386365,
+    "1.4": 1.3796700484131827,
+    "1.5": 1.1559515505524505,
+    "1.6": 0.9597515658772009,
+    "1.7": 0.8849645594783541,
+    "1.8": 0.8849645594783541,
+    "1.9": 0.8849645594783541,
+    "2.0": 0.8849645594783541,
+    "0.95": 2.1163859934372486
+   },
+   "best_friction": 1.7,
+   "n": 16
+  },
+  "grip_only/pure_turn": {
+   "rms_heading_err_1s_deg": {
+    "0.4": 1.076569379697389,
+    "0.5": 1.10532983667648,
+    "0.6": 1.134982681369325,
+    "0.7": 1.1103436160557876,
+    "0.8": 1.138835626626955,
+    "0.9": 1.110637438585208,
+    "1.0": 0.9669928608938428,
+    "1.1": 0.9778402426101891,
+    "1.2": 0.9389692709095995,
+    "1.3": 0.7269222324773913,
+    "1.4": 0.3445974394025981,
+    "1.5": 0.08318902465980138,
+    "1.6": 0.08318902465980138,
+    "1.7": 0.08318902465980138,
+    "1.8": 0.08318902465980138,
+    "1.9": 0.08318902465980138,
+    "2.0": 0.08318902465980138,
+    "0.95": 1.0354223111156473
+   },
+   "best_friction": 1.5,
+   "n": 16
+  }
+ },
+ "by_trial": [
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": -0.06,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.01218774690769163,
+     "lateral_err_m": -0.0043228780824714555,
+     "real_turn_deg": 7.253341674804686
+    },
+    "1.0": {
+     "heading_err_deg": 0.03779999519840636,
+     "lateral_err_m": -0.002532232137432708,
+     "real_turn_deg": 14.529663085937496
+    },
+    "1.5": {
+     "heading_err_deg": 0.08633625404974156,
+     "lateral_err_m": 0.011328067649736314,
+     "real_turn_deg": 21.807525634765614
+    }
+   },
+   "measured_decel_1s": 0.0034746832740371048
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": 0.06,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.010193143466017072,
+     "lateral_err_m": 0.005782878395122565,
+     "real_turn_deg": -7.1378784179687464
+    },
+    "1.0": {
+     "heading_err_deg": -0.0646212857764753,
+     "lateral_err_m": -5.768600615913737e-05,
+     "real_turn_deg": -14.31628417968751
+    },
+    "1.5": {
+     "heading_err_deg": -0.15907439642203813,
+     "lateral_err_m": -0.028513636709813307,
+     "real_turn_deg": -21.512481689453136
+    }
+   },
+   "measured_decel_1s": -0.07278126025211229
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": -0.06,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.2656805316654396,
+     "lateral_err_m": -0.012379008372370274,
+     "real_turn_deg": 6.636978149414066
+    },
+    "1.0": {
+     "heading_err_deg": 0.1803119912980544,
+     "lateral_err_m": -0.1308794894872286,
+     "real_turn_deg": 10.804351806640643
+    }
+   },
+   "measured_decel_1s": 10.870882070641983
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": 0.06,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.3850182520330778,
+     "lateral_err_m": 0.005368699846218718,
+     "real_turn_deg": -6.732940673828102
+    },
+    "1.0": {
+     "heading_err_deg": -0.41592856644872783,
+     "lateral_err_m": 0.08923066054506157,
+     "real_turn_deg": -11.083969116210922
+    }
+   },
+   "measured_decel_1s": 10.130231924709587
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": -0.1,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.0324218089610339,
+     "lateral_err_m": -0.009056489242463276,
+     "real_turn_deg": 11.806579589843752
+    },
+    "1.0": {
+     "heading_err_deg": 0.15603901519493663,
+     "lateral_err_m": 0.0095356841719802,
+     "real_turn_deg": 23.67019653320311
+    },
+    "1.5": {
+     "heading_err_deg": 0.3895392045614304,
+     "lateral_err_m": 0.08101260415450748,
+     "real_turn_deg": 35.55310058593751
+    }
+   },
+   "measured_decel_1s": -0.025682341865293168
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": 0.1,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.020394112307858436,
+     "lateral_err_m": 0.01040825397355963,
+     "real_turn_deg": -11.72402954101562
+    },
+    "1.0": {
+     "heading_err_deg": -0.1593307066675851,
+     "lateral_err_m": -0.00835353963739211,
+     "real_turn_deg": -23.518234252929695
+    }
+   },
+   "measured_decel_1s": -0.058607729184407376
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": -0.1,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.4413149299518523,
+     "lateral_err_m": -0.021400466494277553,
+     "real_turn_deg": 10.924346923828129
+    },
+    "1.0": {
+     "heading_err_deg": 0.427495950189049,
+     "lateral_err_m": -0.20029094131881542,
+     "real_turn_deg": 17.87904357910157
+    }
+   },
+   "measured_decel_1s": 10.725807118824576
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": 0.1,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.3734993436605066,
+     "lateral_err_m": 0.025772320488216895,
+     "real_turn_deg": -11.039428710937509
+    },
+    "1.0": {
+     "heading_err_deg": -0.3132926807810841,
+     "lateral_err_m": 0.2056293803862972,
+     "real_turn_deg": -18.050506591796893
+    }
+   },
+   "measured_decel_1s": 10.675618645833207
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": -0.15,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.14810976631637637,
+     "lateral_err_m": -0.01027060838498522,
+     "real_turn_deg": 17.398925781250014
+    },
+    "1.0": {
+     "heading_err_deg": 0.4844190791264635,
+     "lateral_err_m": 0.04496640675758569,
+     "real_turn_deg": 34.86528015136719
+    }
+   },
+   "measured_decel_1s": -0.0006957249383621189
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": 0.15,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.040762639148094144,
+     "lateral_err_m": 0.016461079173899013,
+     "real_turn_deg": -17.20852661132813
+    },
+    "1.0": {
+     "heading_err_deg": -0.385723506942718,
+     "lateral_err_m": -0.03480084269079488,
+     "real_turn_deg": -34.53144836425783
+    }
+   },
+   "measured_decel_1s": -0.044003512923854515
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": -0.15,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 1.2058488673294459,
+     "lateral_err_m": 0.06254428786698775,
+     "real_turn_deg": 16.000183105468754
+    },
+    "1.0": {
+     "heading_err_deg": 1.2508143021233684,
+     "lateral_err_m": -0.14335795080289654,
+     "real_turn_deg": 25.52214050292969
+    }
+   },
+   "measured_decel_1s": 11.142681679113805
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": 0.15,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -1.204569152396941,
+     "lateral_err_m": -0.06864336979147709,
+     "real_turn_deg": -15.99908447265624
+    },
+    "1.0": {
+     "heading_err_deg": 0.4604287126145835,
+     "lateral_err_m": 0.16303665395668682,
+     "real_turn_deg": -23.904067993164066
+    }
+   },
+   "measured_decel_1s": 11.203112150195807
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": -0.22,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 1.0516541206120904,
+     "lateral_err_m": 0.02795003328917648,
+     "real_turn_deg": 24.608215332031243
+    },
+    "1.0": {
+     "heading_err_deg": 2.969330725663362,
+     "lateral_err_m": 0.28094882070957994,
+     "real_turn_deg": 49.358451843261726
+    }
+   },
+   "measured_decel_1s": 0.03422809664766113
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": 0.22,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.7713118910899454,
+     "lateral_err_m": -0.007282740646984861,
+     "real_turn_deg": -24.387832641601577
+    }
+   },
+   "measured_decel_1s": 0.017947492163589998
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": -0.22,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 1.9604562545855675,
+     "lateral_err_m": 0.2414430105229907,
+     "real_turn_deg": 22.52992248535157
+    }
+   },
+   "measured_decel_1s": 12.141314951354204
+  },
+  {
+   "v0": 12,
+   "ay_target": null,
+   "steer": 0.22,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -2.114324633163727,
+     "lateral_err_m": -0.26087425508754364,
+     "real_turn_deg": -22.983154296875007
+    }
+   },
+   "measured_decel_1s": 11.915612696401688
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": -0.06,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.014943805654375608,
+     "lateral_err_m": 0.009228947042701946,
+     "real_turn_deg": 8.685531616210925
+    },
+    "1.0": {
+     "heading_err_deg": 0.001048462199856551,
+     "lateral_err_m": 0.03277192708403437,
+     "real_turn_deg": 17.429702758789055
+    },
+    "1.5": {
+     "heading_err_deg": 0.07089442893723143,
+     "lateral_err_m": 0.08044787903159886,
+     "real_turn_deg": 26.181350708007802
+    }
+   },
+   "measured_decel_1s": 0.007470188156807112
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": 0.06,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.00879258790630337,
+     "lateral_err_m": -0.009696763689425273,
+     "real_turn_deg": -8.585479736328114
+    },
+    "1.0": {
+     "heading_err_deg": -0.03287059068243557,
+     "lateral_err_m": -0.03858531399996905,
+     "real_turn_deg": -17.24252319335938
+    }
+   },
+   "measured_decel_1s": -0.06140684177033329
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": -0.06,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.43566942926653696,
+     "lateral_err_m": 0.004236471318846109,
+     "real_turn_deg": 8.314727783203123
+    },
+    "1.0": {
+     "heading_err_deg": 0.8253475966447794,
+     "lateral_err_m": 0.01579768996192677,
+     "real_turn_deg": 14.582962036132797
+    }
+   },
+   "measured_decel_1s": 7.413881571421159
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": 0.06,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.5482210179862709,
+     "lateral_err_m": -0.01788777712373399,
+     "real_turn_deg": -8.517944335937505
+    },
+    "1.0": {
+     "heading_err_deg": -1.3076463945299461,
+     "lateral_err_m": -0.09483523453934913,
+     "real_turn_deg": -15.245407104492188
+    },
+    "1.5": {
+     "heading_err_deg": -0.9802594140869442,
+     "lateral_err_m": -0.0010423671671456192,
+     "real_turn_deg": -18.73512268066405
+    }
+   },
+   "measured_decel_1s": 7.106544324355222
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": -0.1,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.029694986191215512,
+     "lateral_err_m": 0.002848704942291113,
+     "real_turn_deg": 14.213439941406266
+    },
+    "1.0": {
+     "heading_err_deg": 0.09640507481224646,
+     "lateral_err_m": 0.04555567854099555,
+     "real_turn_deg": 28.53579711914063
+    }
+   },
+   "measured_decel_1s": 0.04440529841379437
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": 0.1,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.01741875223934156,
+     "lateral_err_m": -0.004340720391993295,
+     "real_turn_deg": -14.053207397460943
+    },
+    "1.0": {
+     "heading_err_deg": -0.14778286259105886,
+     "lateral_err_m": -0.056921898337897146,
+     "real_turn_deg": -28.234756469726555
+    }
+   },
+   "measured_decel_1s": -0.027286876186519038
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": -0.1,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 1.1669984544512055,
+     "lateral_err_m": 0.11245647274657646,
+     "real_turn_deg": 13.599960327148434
+    },
+    "1.0": {
+     "heading_err_deg": 2.8596109976396864,
+     "lateral_err_m": 0.2913000046694119,
+     "real_turn_deg": 23.836761474609375
+    }
+   },
+   "measured_decel_1s": 7.511531252457185
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": 0.1,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -1.3351762578738033,
+     "lateral_err_m": -0.14719906175339986,
+     "real_turn_deg": -13.939392089843734
+    },
+    "1.0": {
+     "heading_err_deg": -3.7907032579045885,
+     "lateral_err_m": -0.46148589110065796,
+     "real_turn_deg": -24.916305541992188
+    }
+   },
+   "measured_decel_1s": 7.243216820938287
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": -0.15,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.6490090385956598,
+     "lateral_err_m": 0.068286498639009,
+     "real_turn_deg": 20.729461669921875
+    },
+    "1.0": {
+     "heading_err_deg": 2.0363025982907916,
+     "lateral_err_m": 0.47999570554637555,
+     "real_turn_deg": 41.6383514404297
+    }
+   },
+   "measured_decel_1s": 0.12056836950186067
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": 0.15,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.452616231314501,
+     "lateral_err_m": -0.04544833383047655,
+     "real_turn_deg": -20.504287719726577
+    }
+   },
+   "measured_decel_1s": 0.08544758163752669
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": -0.15,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 1.9684204880334362,
+     "lateral_err_m": 0.3324513282563904,
+     "real_turn_deg": 19.91865539550781
+    },
+    "1.0": {
+     "heading_err_deg": 6.032581843894826,
+     "lateral_err_m": 1.2121302681006796,
+     "real_turn_deg": 34.757354736328125
+    }
+   },
+   "measured_decel_1s": 7.676777723835699
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": 0.15,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -2.169842990161814,
+     "lateral_err_m": -0.34776803468541095,
+     "real_turn_deg": -20.145263671874993
+    },
+    "1.0": {
+     "heading_err_deg": -6.527521968612123,
+     "lateral_err_m": -1.294563657100199,
+     "real_turn_deg": -35.31143188476563
+    }
+   },
+   "measured_decel_1s": 7.781531340250861
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": -0.22,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 2.411425705302518,
+     "lateral_err_m": 0.4628815902152109,
+     "real_turn_deg": 28.940444946289066
+    }
+   },
+   "measured_decel_1s": 0.3197927128448441
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": 0.22,
+   "brake": 0.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -2.1344802665068694,
+     "lateral_err_m": -0.45028197218339394,
+     "real_turn_deg": -28.760116577148434
+    }
+   },
+   "measured_decel_1s": 0.35336729149625407
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": -0.22,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 4.536440832507687,
+     "lateral_err_m": 0.6927143958318415,
+     "real_turn_deg": 27.884521484375004
+    },
+    "1.0": {
+     "heading_err_deg": 12.574015735317301,
+     "lateral_err_m": 2.404351221419124,
+     "real_turn_deg": 48.620391845703125
+    }
+   },
+   "measured_decel_1s": 8.07753259968905
+  },
+  {
+   "v0": 15,
+   "ay_target": null,
+   "steer": 0.22,
+   "brake": 1.0,
+   "abort": "collision with static.guardrail",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -4.930461297195599,
+     "lateral_err_m": -0.7589678197385491,
+     "real_turn_deg": -28.502273559570316
+    }
+   },
+   "measured_decel_1s": 7.923463135064372
+  }
+ ]
+}

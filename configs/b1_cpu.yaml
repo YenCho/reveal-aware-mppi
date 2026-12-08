@@ -1,0 +1,111 @@
+# Highway MPPI CPU v1 submission-candidate configuration.
+# Derived from the preserved v6 pilot's plant, model, objective, and CPU kernel.
+# Episode limit: 30 s (the 12 s pilot remains historical development evidence).
+# Four families: normal, sudden, merge, diverge; schedules belong to the environment.
+# Factory: K64/K128 execute exactly K direct + coarse proposals per plan.
+# CPU50: B0 paired chunk32 / B1-L1 chunk32, all capped at 512 proposals.
+# Common dense verification cap: 4, with one slot reserved for standalone stop.
+# Deadline: observation acquisition through publication, strict > 50 ms is late.
+# This policy is not the sealed final M0 lock; stage 2 selects the L1 checkpoint.
+schema_version: 1
+stage: development
+timing:
+  planner_dt_s: 0.05
+  simulator_dt_s: 0.005
+  horizon_steps: 50
+  episode_duration_s: 30.0
+runtime:
+  device: cpu
+  seed: 101
+  plant: local
+  profile: reference
+  cpu_kernel: cpp
+carla:
+  host: 127.0.0.1
+  port: 2000
+  timeout_s: 5.0
+  expected_version: 0.9.16
+vehicle:
+  mass_kg: 1500.0
+  inertia_kgm2: 2400.0
+  lf_m: 1.2
+  lr_m: 1.5
+  cornering_front_n_rad: 80000.0
+  cornering_rear_n_rad: 100000.0
+  length_m: 4.6
+  width_m: 1.8
+  friction: 0.9
+  gravity_m_s2: 9.81
+  ax_min_m_s2: -7.0
+  ax_max_m_s2: 3.0
+  steering_max_rad: 0.5
+  steering_rate_max_rad_s: 0.6
+  low_speed_m_s: 1.0
+  integration_dt_s: 0.005
+validation:
+  collision_margin_m: 0.15
+  road_margin_m: 0.05
+  stop_speed_m_s: 0.1
+  stop_yaw_rate_rad_s: 0.05
+  braking_max_time_s: 10.0
+carla_braking_response:
+  # Additional proof case for B1/L1 on CARLA. The plant still receives full brake.
+  delay_s: 0.15
+  deceleration_m_s2: 5.0
+planner:
+  samples: 512
+  iterations: 1
+  final_candidates: 3
+  temperature: 15.0
+  update_rate: 0.3
+  noise_ax_m_s2: 2.0
+  noise_steering_rate_rad_s: 0.12
+  noise_correlation: 0.8
+  antithetic_steering: true
+  deadline_s: null
+  exploration_fraction: 0.1
+  quota_profile: uniform
+  mode_terminal_cost: 5.0
+  prior_ax_m_s2: 2.0
+  prior_steering_rate_rad_s: 0.12
+  broad_ax_m_s2: 4.0
+  broad_steering_rate_rad_s: 0.3
+costs:
+  progress: 1.0
+  speed: 10.0
+  lateral: 1.0
+  heading: 40.0
+  road: 30.0
+  obstacle: 45.0
+  ax: 0.08
+  steering_rate: 0.5
+  control_change: 0.1
+  terminal_speed: 10.0
+  road_clearance_m: 1.0
+  obstacle_longitudinal_padding_m: 3.0
+  obstacle_lateral_padding_m: 0.4
+  goal_footprint_lateral: 0.0
+  goal_footprint_approach_m: 30.0
+scenario:
+  lane_width_m: 3.5
+  initial_speed_m_s: 12.0
+  target_speed_m_s: 12.0
+  goal_x_m: 70.0
+  obstacle_x_m: 32.0
+  obstacle_y_m: 0.0
+  obstacle_length_m: 4.0
+  obstacle_width_m: 1.8
+  hazard_time_s: 1.0
+  blocked_width_m: 12.0
+  near_stop_speed_m_s: 0.05
+carla_mapping:
+  blueprint: vehicle.tesla.model3
+  throttle_ax_full_m_s2: 3.0
+  brake_ax_full_m_s2: 7.0
+  max_steer_rad: 0.5
+  actor_origin_to_cg_forward_m: 0.0
+  actor_origin_to_cg_left_m: 0.0
+carla_physics:
+  enabled: true
+  max_substep_delta_time_s: 0.005
+  max_substeps: 1

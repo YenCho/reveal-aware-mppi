@@ -1,0 +1,1323 @@
+{
+ "wheel_sign": -1.0,
+ "fits": {
+  "planner/braking": {
+   "rms_heading_err_1s_deg": {
+    "0.4": 0.5146000998902011,
+    "0.45": 0.5242795389870419,
+    "0.5": 0.5509279988141738,
+    "0.55": 0.5779078311400244,
+    "0.6": 0.6356458098795306,
+    "0.65": 0.6979294088944477,
+    "0.7": 0.763647205088792,
+    "0.75": 0.8319858041144659,
+    "0.8": 0.8716707509262753,
+    "0.85": 0.6680459056624195,
+    "0.9": 0.6318760747856051,
+    "0.95": 0.6318760747856051,
+    "1.0": 0.6318760747856051
+   },
+   "best_friction": 0.4,
+   "n": 35
+  },
+  "planner/pure_turn": {
+   "rms_heading_err_1s_deg": {
+    "0.4": 0.04244545466727674,
+    "0.45": 0.04244545466727674,
+    "0.5": 0.04244545466727674,
+    "0.55": 0.04244545466727674,
+    "0.6": 0.04244545466727674,
+    "0.65": 0.04244545466727674,
+    "0.7": 0.04244545466727674,
+    "0.75": 0.04244545466727674,
+    "0.8": 0.04244545466727674,
+    "0.85": 0.04244545466727674,
+    "0.9": 0.04244545466727674,
+    "0.95": 0.04244545466727674,
+    "1.0": 0.04244545466727674
+   },
+   "best_friction": 0.4,
+   "n": 17
+  },
+  "grip_only/braking": {
+   "rms_heading_err_1s_deg": {
+    "0.4": 0.5719346119160643,
+    "0.45": 0.6337468584578541,
+    "0.5": 0.6853548471210646,
+    "0.55": 0.7189739325430001,
+    "0.6": 0.714336463051683,
+    "0.65": 0.7362814234856937,
+    "0.7": 0.7720404020836747,
+    "0.75": 0.7756352880677491,
+    "0.8": 0.7017042522531302,
+    "0.85": 0.6251136273957995,
+    "0.9": 0.6251136273957995,
+    "0.95": 0.6251136273957995,
+    "1.0": 0.6251136273957995
+   },
+   "best_friction": 0.4,
+   "n": 35
+  },
+  "grip_only/pure_turn": {
+   "rms_heading_err_1s_deg": {
+    "0.4": 0.03541599657949859,
+    "0.45": 0.03541599657949859,
+    "0.5": 0.03541599657949859,
+    "0.55": 0.03541599657949859,
+    "0.6": 0.03541599657949859,
+    "0.65": 0.03541599657949859,
+    "0.7": 0.03541599657949859,
+    "0.75": 0.03541599657949859,
+    "0.8": 0.03541599657949859,
+    "0.85": 0.03541599657949859,
+    "0.9": 0.03541599657949859,
+    "0.95": 0.03541599657949859,
+    "1.0": 0.03541599657949859
+   },
+   "best_friction": 0.4,
+   "n": 17
+  }
+ },
+ "by_trial": [
+  {
+   "v0": 15,
+   "ay_target": 1.5,
+   "steer": -0.0156,
+   "brake": 0.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.008636380697230824,
+     "lateral_err_m": 0.00402664522162872,
+     "real_turn_deg": 2.3185577392578027
+    },
+    "1.0": {
+     "heading_err_deg": -0.017300700865690664,
+     "lateral_err_m": 0.010008436997648267,
+     "real_turn_deg": 4.636932373046874
+    },
+    "1.5": {
+     "heading_err_deg": -0.025723714855676285,
+     "lateral_err_m": 0.014624972729636867,
+     "real_turn_deg": 6.954864501953126
+    }
+   },
+   "measured_decel_1s": 0.018088456135739506
+  },
+  {
+   "v0": 15,
+   "ay_target": 1.5,
+   "steer": 0.0156,
+   "brake": 0.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.006542157622784112,
+     "lateral_err_m": -0.004035961152239716,
+     "real_turn_deg": -2.287155151367185
+    },
+    "1.0": {
+     "heading_err_deg": 0.007096765152266001,
+     "lateral_err_m": -0.011174479861018771,
+     "real_turn_deg": -4.579681396484365
+    },
+    "1.5": {
+     "heading_err_deg": 0.002627364172880753,
+     "lateral_err_m": -0.020719848970516597,
+     "real_turn_deg": -6.875778198242169
+    }
+   },
+   "measured_decel_1s": -0.05721074019258765
+  },
+  {
+   "v0": 15,
+   "ay_target": 1.5,
+   "steer": -0.0156,
+   "brake": 0.5,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.02978498543991725,
+     "lateral_err_m": -0.002837759955258843,
+     "real_turn_deg": 2.2351531982422
+    },
+    "1.0": {
+     "heading_err_deg": -0.022542914908817286,
+     "lateral_err_m": -0.03139326240430289,
+     "real_turn_deg": 4.140090942382828
+    },
+    "1.5": {
+     "heading_err_deg": -0.4175664005099675,
+     "lateral_err_m": -0.15922721657555483,
+     "real_turn_deg": 5.453155517578125
+    }
+   },
+   "measured_decel_1s": 5.377800760376653
+  },
+  {
+   "v0": 15,
+   "ay_target": 1.5,
+   "steer": 0.0156,
+   "brake": 0.5,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.028558925761909815,
+     "lateral_err_m": 0.0023024104111169542,
+     "real_turn_deg": -2.2561492919921977
+    },
+    "1.0": {
+     "heading_err_deg": 0.03064541453197521,
+     "lateral_err_m": 0.031047321264759745,
+     "real_turn_deg": -4.177673339843748
+    },
+    "1.5": {
+     "heading_err_deg": 0.3642912418340332,
+     "lateral_err_m": 0.1591489237834865,
+     "real_turn_deg": -5.575881958007809
+    }
+   },
+   "measured_decel_1s": 5.331934382544091
+  },
+  {
+   "v0": 15,
+   "ay_target": 1.5,
+   "steer": -0.0156,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.1203517064236177,
+     "lateral_err_m": 0.0014643489805396962,
+     "real_turn_deg": 2.246307373046867
+    },
+    "1.0": {
+     "heading_err_deg": 0.23059737777354275,
+     "lateral_err_m": 0.007529623623378851,
+     "real_turn_deg": 3.9481964111327983
+    }
+   },
+   "measured_decel_1s": 7.3798744948690205
+  },
+  {
+   "v0": 15,
+   "ay_target": 1.5,
+   "steer": 0.0156,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.11614951211935981,
+     "lateral_err_m": -0.0017651181812754495,
+     "real_turn_deg": -2.243957519531252
+    },
+    "1.0": {
+     "heading_err_deg": -0.20855087545823958,
+     "lateral_err_m": -0.006799204719266511,
+     "real_turn_deg": -3.9299774169921893
+    }
+   },
+   "measured_decel_1s": 7.386518069721994
+  },
+  {
+   "v0": 15,
+   "ay_target": 3.0,
+   "steer": -0.0312,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.014425798748081111,
+     "lateral_err_m": 0.007127116488735141,
+     "real_turn_deg": 4.591339111328137
+    },
+    "1.0": {
+     "heading_err_deg": -0.019545582086982156,
+     "lateral_err_m": 0.019570744270193032,
+     "real_turn_deg": 9.18672180175781
+    },
+    "1.5": {
+     "heading_err_deg": -0.014992132708000852,
+     "lateral_err_m": 0.03550424075213055,
+     "real_turn_deg": 13.78472900390626
+    }
+   },
+   "measured_decel_1s": -0.011052433717811283
+  },
+  {
+   "v0": 15,
+   "ay_target": 3.0,
+   "steer": 0.0312,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.011496320507585485,
+     "lateral_err_m": -0.0062589512193790085,
+     "real_turn_deg": -4.551345825195316
+    },
+    "1.0": {
+     "heading_err_deg": 0.006595081297518205,
+     "lateral_err_m": -0.02115562669905412,
+     "real_turn_deg": -9.113525390625002
+    },
+    "1.5": {
+     "heading_err_deg": -0.014118913822312605,
+     "lateral_err_m": -0.04384671642955287,
+     "real_turn_deg": -13.68370056152343
+    }
+   },
+   "measured_decel_1s": -0.05934660115736534
+  },
+  {
+   "v0": 15,
+   "ay_target": 3.0,
+   "steer": -0.0312,
+   "brake": 0.5,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.05794721253183462,
+     "lateral_err_m": -0.0054981571988490935,
+     "real_turn_deg": 4.443405151367184
+    },
+    "1.0": {
+     "heading_err_deg": -0.05279012137786554,
+     "lateral_err_m": -0.06360295626721531,
+     "real_turn_deg": 8.220382690429677
+    },
+    "1.5": {
+     "heading_err_deg": -0.7667736714292823,
+     "lateral_err_m": -0.315375580343369,
+     "real_turn_deg": 10.894485473632818
+    }
+   },
+   "measured_decel_1s": 5.3845836643446034
+  },
+  {
+   "v0": 15,
+   "ay_target": 3.0,
+   "steer": 0.0312,
+   "brake": 0.5,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.09853925906825778,
+     "lateral_err_m": -0.0005462522220859838,
+     "real_turn_deg": -4.522064208984394
+    },
+    "1.0": {
+     "heading_err_deg": -0.0731437781070098,
+     "lateral_err_m": 0.03204612630176357,
+     "real_turn_deg": -8.420501708984398
+    },
+    "1.5": {
+     "heading_err_deg": 0.48143415864972305,
+     "lateral_err_m": 0.23921328636681607,
+     "real_turn_deg": -11.28965759277344
+    }
+   },
+   "measured_decel_1s": 4.848220688448693
+  },
+  {
+   "v0": 15,
+   "ay_target": 3.0,
+   "steer": -0.0312,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.239445909059655,
+     "lateral_err_m": 0.0028274240831679407,
+     "real_turn_deg": 4.475860595703127
+    },
+    "1.0": {
+     "heading_err_deg": 0.45046714889129286,
+     "lateral_err_m": 0.0128828993628874,
+     "real_turn_deg": 7.856613159179674
+    }
+   },
+   "measured_decel_1s": 7.443203516760122
+  },
+  {
+   "v0": 15,
+   "ay_target": 3.0,
+   "steer": 0.0312,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.23357802416388126,
+     "lateral_err_m": -0.0030452980313737813,
+     "real_turn_deg": -4.462982177734395
+    },
+    "1.0": {
+     "heading_err_deg": -0.44309314027400226,
+     "lateral_err_m": -0.013154245761221034,
+     "real_turn_deg": -7.8343505859375036
+    },
+    "1.5": {
+     "heading_err_deg": -0.16193254173425675,
+     "lateral_err_m": 0.10697365537300332,
+     "real_turn_deg": -9.595718383789064
+    }
+   },
+   "measured_decel_1s": 7.421866398260883
+  },
+  {
+   "v0": 15,
+   "ay_target": 4.5,
+   "steer": -0.0468,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.01936654021824134,
+     "lateral_err_m": 0.007639903074877517,
+     "real_turn_deg": 6.854217529296881
+    },
+    "1.0": {
+     "heading_err_deg": -0.01272482963779786,
+     "lateral_err_m": 0.026387561293526617,
+     "real_turn_deg": 13.714630126953137
+    }
+   },
+   "measured_decel_1s": -0.010443621609537601
+  },
+  {
+   "v0": 15,
+   "ay_target": 4.5,
+   "steer": -0.0468,
+   "brake": 0.5,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.08576819585225057,
+     "lateral_err_m": -0.00960637890149249,
+     "real_turn_deg": 6.6257629394531135
+    },
+    "1.0": {
+     "heading_err_deg": -0.07990183056832999,
+     "lateral_err_m": -0.09634126871237592,
+     "real_turn_deg": 12.247482299804677
+    },
+    "1.5": {
+     "heading_err_deg": -1.1346189601302463,
+     "lateral_err_m": -0.47172895018796945,
+     "real_turn_deg": 16.227844238281236
+    }
+   },
+   "measured_decel_1s": 5.464502492986018
+  },
+  {
+   "v0": 15,
+   "ay_target": 4.5,
+   "steer": -0.0468,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.3558237325744124,
+     "lateral_err_m": 0.003344647419011124,
+     "real_turn_deg": 6.652999877929699
+    },
+    "1.0": {
+     "heading_err_deg": 0.719441887893476,
+     "lateral_err_m": 0.016760867045702964,
+     "real_turn_deg": 11.711242675781266
+    },
+    "1.5": {
+     "heading_err_deg": 0.14058202926950225,
+     "lateral_err_m": -0.16940629445715874,
+     "real_turn_deg": 14.154144287109368
+    }
+   },
+   "measured_decel_1s": 7.439401459322257
+  },
+  {
+   "v0": 15,
+   "ay_target": 4.5,
+   "steer": 0.0468,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.4315736973821185,
+     "lateral_err_m": -0.014444048820508329,
+     "real_turn_deg": -6.734619140624977
+    },
+    "1.0": {
+     "heading_err_deg": -1.0181368470023686,
+     "lateral_err_m": -0.0747694990679739,
+     "real_turn_deg": -12.015838623046868
+    },
+    "1.5": {
+     "heading_err_deg": -0.6698119816942322,
+     "lateral_err_m": 0.010698228186464862,
+     "real_turn_deg": -14.684906005859357
+    }
+   },
+   "measured_decel_1s": 7.085737775394395
+  },
+  {
+   "v0": 20,
+   "ay_target": 1.5,
+   "steer": -0.0088,
+   "brake": 0.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.007828926200638294,
+     "lateral_err_m": 0.007362969709626752,
+     "real_turn_deg": 1.681579589843745
+    },
+    "1.0": {
+     "heading_err_deg": -0.022351787683864702,
+     "lateral_err_m": 0.014370683039424972,
+     "real_turn_deg": 3.3598785400390465
+    },
+    "1.5": {
+     "heading_err_deg": -0.04012124871041215,
+     "lateral_err_m": 0.01898088464615229,
+     "real_turn_deg": 5.035018920898426
+    }
+   },
+   "measured_decel_1s": 0.0868635066832546
+  },
+  {
+   "v0": 20,
+   "ay_target": 1.5,
+   "steer": 0.0088,
+   "brake": 0.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.0066206789210937035,
+     "lateral_err_m": -0.006943541580731902,
+     "real_turn_deg": -1.650680541992182
+    },
+    "1.0": {
+     "heading_err_deg": 0.014758823454318115,
+     "lateral_err_m": -0.01621230897523133,
+     "real_turn_deg": -3.302536010742184
+    },
+    "1.5": {
+     "heading_err_deg": 0.019927216569377928,
+     "lateral_err_m": -0.026708802669354437,
+     "real_turn_deg": -4.956695556640612
+    }
+   },
+   "measured_decel_1s": -0.05306988880675334
+  },
+  {
+   "v0": 20,
+   "ay_target": 1.5,
+   "steer": -0.0088,
+   "brake": 0.5,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.06910820922592517,
+     "lateral_err_m": 0.002198451558872722,
+     "real_turn_deg": 1.678146362304688
+    },
+    "1.0": {
+     "heading_err_deg": 0.13457784529708475,
+     "lateral_err_m": 0.003192051447034057,
+     "real_turn_deg": 3.2191162109375098
+    },
+    "1.5": {
+     "heading_err_deg": 0.10785592458201461,
+     "lateral_err_m": -0.024235919251510876,
+     "real_turn_deg": 4.537185668945315
+    }
+   },
+   "measured_decel_1s": 4.577546972067852
+  },
+  {
+   "v0": 20,
+   "ay_target": 1.5,
+   "steer": 0.0088,
+   "brake": 0.5,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.06950292929699704,
+     "lateral_err_m": -0.002784717528079005,
+     "real_turn_deg": -1.7009887695312453
+    },
+    "1.0": {
+     "heading_err_deg": -0.13448345976796558,
+     "lateral_err_m": -0.0035595670833389083,
+     "real_turn_deg": -3.2643737792968768
+    },
+    "1.5": {
+     "heading_err_deg": -0.1045696185768123,
+     "lateral_err_m": 0.023782704405935287,
+     "real_turn_deg": -4.602005004882821
+    }
+   },
+   "measured_decel_1s": 4.627952107143379
+  },
+  {
+   "v0": 20,
+   "ay_target": 1.5,
+   "steer": -0.0088,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.14504886787561772,
+     "lateral_err_m": 0.005017825850651926,
+     "real_turn_deg": 1.7184906005859508
+    },
+    "1.0": {
+     "heading_err_deg": 0.38341752131304047,
+     "lateral_err_m": 0.03664801608684891,
+     "real_turn_deg": 3.2449340820312584
+    },
+    "1.5": {
+     "heading_err_deg": 0.522109631328488,
+     "lateral_err_m": 0.0795554197278403,
+     "real_turn_deg": 4.383377075195312
+    }
+   },
+   "measured_decel_1s": 6.761955730407546
+  },
+  {
+   "v0": 20,
+   "ay_target": 1.5,
+   "steer": 0.0088,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.14143585307040407,
+     "lateral_err_m": -0.005494010348327284,
+     "real_turn_deg": -1.7223358154296844
+    },
+    "1.0": {
+     "heading_err_deg": -0.3737307926788479,
+     "lateral_err_m": -0.036233890830495226,
+     "real_turn_deg": -3.2501220703124973
+    },
+    "1.5": {
+     "heading_err_deg": -0.5088421590587204,
+     "lateral_err_m": -0.07907412712415104,
+     "real_turn_deg": -4.392868041992175
+    }
+   },
+   "measured_decel_1s": 6.761456015566395
+  },
+  {
+   "v0": 20,
+   "ay_target": 3.0,
+   "steer": -0.0176,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.016100094707450555,
+     "lateral_err_m": 0.011840062118558436,
+     "real_turn_deg": 3.3461151123047013
+    },
+    "1.0": {
+     "heading_err_deg": -0.04169962123527653,
+     "lateral_err_m": 0.026466837117592804,
+     "real_turn_deg": 6.68695068359376
+    },
+    "1.5": {
+     "heading_err_deg": -0.07028242402650325,
+     "lateral_err_m": 0.03590741792886926,
+     "real_turn_deg": 10.0220947265625
+    }
+   },
+   "measured_decel_1s": 0.07129519358396763
+  },
+  {
+   "v0": 20,
+   "ay_target": 3.0,
+   "steer": 0.0176,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.013614068997110632,
+     "lateral_err_m": -0.011688974777522468,
+     "real_turn_deg": -3.2921142578125173
+    },
+    "1.0": {
+     "heading_err_deg": 0.02848900794049956,
+     "lateral_err_m": -0.029507841554422067,
+     "real_turn_deg": -6.5865631103515785
+    },
+    "1.5": {
+     "heading_err_deg": 0.03554909194923097,
+     "lateral_err_m": -0.05007537411215649,
+     "real_turn_deg": -9.885009765625012
+    }
+   },
+   "measured_decel_1s": -0.0508744299950763
+  },
+  {
+   "v0": 20,
+   "ay_target": 3.0,
+   "steer": -0.0176,
+   "brake": 0.5,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.1342982977396263,
+     "lateral_err_m": 0.005704794821531637,
+     "real_turn_deg": 3.3408508300781303
+    },
+    "1.0": {
+     "heading_err_deg": 0.2629132005991368,
+     "lateral_err_m": 0.005994105963777245,
+     "real_turn_deg": 6.408035278320314
+    },
+    "1.5": {
+     "heading_err_deg": 0.20833611998660106,
+     "lateral_err_m": -0.04913913860027652,
+     "real_turn_deg": 9.029495239257823
+    }
+   },
+   "measured_decel_1s": 4.590752746569898
+  },
+  {
+   "v0": 20,
+   "ay_target": 3.0,
+   "steer": 0.0176,
+   "brake": 0.5,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.13677710420817224,
+     "lateral_err_m": -0.005551162090833074,
+     "real_turn_deg": -3.379959106445312
+    },
+    "1.0": {
+     "heading_err_deg": -0.267741546881042,
+     "lateral_err_m": -0.005632519866024643,
+     "real_turn_deg": -6.486358642578128
+    },
+    "1.5": {
+     "heading_err_deg": -0.21136814856666253,
+     "lateral_err_m": 0.04887575859993687,
+     "real_turn_deg": -9.142593383789075
+    }
+   },
+   "measured_decel_1s": 4.632647748307377
+  },
+  {
+   "v0": 20,
+   "ay_target": 3.0,
+   "steer": -0.0176,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.2879496545430031,
+     "lateral_err_m": 0.0092479471660358,
+     "real_turn_deg": 3.4328155517577934
+    },
+    "1.0": {
+     "heading_err_deg": 0.7648872202856134,
+     "lateral_err_m": 0.07078436993811357,
+     "real_turn_deg": 6.483581542968739
+    },
+    "1.5": {
+     "heading_err_deg": 1.0400061388522897,
+     "lateral_err_m": 0.15606798664187316,
+     "real_turn_deg": 8.756530761718734
+    }
+   },
+   "measured_decel_1s": 6.786027108644291
+  },
+  {
+   "v0": 20,
+   "ay_target": 3.0,
+   "steer": 0.0176,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.2832781233396131,
+     "lateral_err_m": -0.008991792226541189,
+     "real_turn_deg": -3.429534912109375
+    },
+    "1.0": {
+     "heading_err_deg": -0.7523128885109125,
+     "lateral_err_m": -0.06990635080599232,
+     "real_turn_deg": -6.473999023437523
+    },
+    "1.5": {
+     "heading_err_deg": -1.0196057591715364,
+     "lateral_err_m": -0.15414449215117,
+     "real_turn_deg": -8.740859985351568
+    }
+   },
+   "measured_decel_1s": 6.787637505824106
+  },
+  {
+   "v0": 20,
+   "ay_target": 4.5,
+   "steer": -0.0263,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.024234764322095512,
+     "lateral_err_m": 0.014919806467625099,
+     "real_turn_deg": 4.990753173828122
+    },
+    "1.0": {
+     "heading_err_deg": -0.059175925088441536,
+     "lateral_err_m": 0.03461071588090684,
+     "real_turn_deg": 9.972427368164059
+    }
+   },
+   "measured_decel_1s": 0.08293231286819136
+  },
+  {
+   "v0": 20,
+   "ay_target": 4.5,
+   "steer": 0.0263,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.021099091873368513,
+     "lateral_err_m": -0.015351794384864191,
+     "real_turn_deg": -4.903091430664059
+    },
+    "1.0": {
+     "heading_err_deg": 0.03936337027180261,
+     "lateral_err_m": -0.039992782871606916,
+     "real_turn_deg": -9.809173583984355
+    }
+   },
+   "measured_decel_1s": -0.049329174371969486
+  },
+  {
+   "v0": 20,
+   "ay_target": 4.5,
+   "steer": -0.0263,
+   "brake": 0.5,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.19730251552664932,
+     "lateral_err_m": 0.006495674811402431,
+     "real_turn_deg": 4.974670410156254
+    },
+    "1.0": {
+     "heading_err_deg": 0.39112097785960537,
+     "lateral_err_m": 0.005257604895627016,
+     "real_turn_deg": 9.541976928710943
+    }
+   },
+   "measured_decel_1s": 4.617402446920725
+  },
+  {
+   "v0": 20,
+   "ay_target": 4.5,
+   "steer": 0.0263,
+   "brake": 0.5,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.198741787289974,
+     "lateral_err_m": -0.010339358205852568,
+     "real_turn_deg": -4.989166259765626
+    },
+    "1.0": {
+     "heading_err_deg": -0.46934923881987894,
+     "lateral_err_m": -0.024496581656668945,
+     "real_turn_deg": -9.642135620117179
+    }
+   },
+   "measured_decel_1s": 4.392294274575146
+  },
+  {
+   "v0": 20,
+   "ay_target": 4.5,
+   "steer": -0.0263,
+   "brake": 1.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.4188713926159274,
+     "lateral_err_m": 0.012268053780305259,
+     "real_turn_deg": 5.068496704101549
+    },
+    "1.0": {
+     "heading_err_deg": 1.1240380110671537,
+     "lateral_err_m": 0.10060102845730931,
+     "real_turn_deg": 9.567840576171855
+    },
+    "1.5": {
+     "heading_err_deg": 1.5205892764000186,
+     "lateral_err_m": 0.22169663128929032,
+     "real_turn_deg": 12.894821166992164
+    }
+   },
+   "measured_decel_1s": 6.816570437468425
+  },
+  {
+   "v0": 20,
+   "ay_target": 4.5,
+   "steer": 0.0263,
+   "brake": 1.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.4274050626118064,
+     "lateral_err_m": -0.012699075814193645,
+     "real_turn_deg": -5.127532958984383
+    },
+    "1.0": {
+     "heading_err_deg": -1.141405939222544,
+     "lateral_err_m": -0.10212157696368385,
+     "real_turn_deg": -9.687088012695318
+    },
+    "1.5": {
+     "heading_err_deg": -1.54700320693807,
+     "lateral_err_m": -0.22867134479732837,
+     "real_turn_deg": -13.077865600585953
+    }
+   },
+   "measured_decel_1s": 6.8256093350217295
+  },
+  {
+   "v0": 25,
+   "ay_target": 1.5,
+   "steer": -0.0056,
+   "brake": 0.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.010522363344889846,
+     "lateral_err_m": 0.008051801027489387,
+     "real_turn_deg": 1.295150756835941
+    },
+    "1.0": {
+     "heading_err_deg": -0.029240685516268804,
+     "lateral_err_m": 0.01821500066681777,
+     "real_turn_deg": 2.584991455078122
+    },
+    "1.5": {
+     "heading_err_deg": -0.053865161231234804,
+     "lateral_err_m": 0.020042628477654686,
+     "real_turn_deg": 3.8697814941406317
+    }
+   },
+   "measured_decel_1s": 0.21997456233005508
+  },
+  {
+   "v0": 25,
+   "ay_target": 1.5,
+   "steer": 0.0056,
+   "brake": 0.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.00961458021673323,
+     "lateral_err_m": -0.007909883717798043,
+     "real_turn_deg": -1.2645111083984157
+    },
+    "1.0": {
+     "heading_err_deg": 0.023690726514879256,
+     "lateral_err_m": -0.01963581758750722,
+     "real_turn_deg": -2.529174804687496
+    },
+    "1.5": {
+     "heading_err_deg": 0.0383014230662615,
+     "lateral_err_m": -0.028550986610241035,
+     "real_turn_deg": -3.793212890625
+    }
+   },
+   "measured_decel_1s": -0.013173866520453714
+  },
+  {
+   "v0": 25,
+   "ay_target": 1.5,
+   "steer": -0.0056,
+   "brake": 0.5,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.0742172873077265,
+     "lateral_err_m": 0.007040107750526916,
+     "real_turn_deg": 1.3167724609374891
+    },
+    "1.0": {
+     "heading_err_deg": 0.20050210071131036,
+     "lateral_err_m": 0.027049907775189327,
+     "real_turn_deg": 2.607192993164057
+    },
+    "1.5": {
+     "heading_err_deg": 0.3085195049292663,
+     "lateral_err_m": 0.03899658700455276,
+     "real_turn_deg": 3.800537109375005
+    }
+   },
+   "measured_decel_1s": 4.226398160408522
+  },
+  {
+   "v0": 25,
+   "ay_target": 1.5,
+   "steer": 0.0056,
+   "brake": 0.5,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.07194622428302773,
+     "lateral_err_m": -0.007449327683625426,
+     "real_turn_deg": -1.3248138427734486
+    },
+    "1.0": {
+     "heading_err_deg": -0.19288656403391888,
+     "lateral_err_m": -0.027900680311851334,
+     "real_turn_deg": -2.6194458007812376
+    },
+    "1.5": {
+     "heading_err_deg": -0.29885095147287055,
+     "lateral_err_m": -0.03965003617334289,
+     "real_turn_deg": -3.8200073242187407
+    }
+   },
+   "measured_decel_1s": 4.094582469039327
+  },
+  {
+   "v0": 25,
+   "ay_target": 1.5,
+   "steer": -0.0056,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.1415113621251184,
+     "lateral_err_m": 0.007620611393278229,
+     "real_turn_deg": 1.3603363037109346
+    },
+    "1.0": {
+     "heading_err_deg": 0.47431562772206787,
+     "lateral_err_m": 0.04635930612180807,
+     "real_turn_deg": 2.7409820556640554
+    },
+    "1.5": {
+     "heading_err_deg": 0.6880099190475063,
+     "lateral_err_m": 0.1262432956790678,
+     "real_turn_deg": 3.8288116455077925
+    }
+   },
+   "measured_decel_1s": 6.7725774605005
+  },
+  {
+   "v0": 25,
+   "ay_target": 1.5,
+   "steer": 0.0056,
+   "brake": 1.0,
+   "abort": null,
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.14254031823409746,
+     "lateral_err_m": -0.008075083522508497,
+     "real_turn_deg": -1.382827758789076
+    },
+    "1.0": {
+     "heading_err_deg": -0.47353816107796154,
+     "lateral_err_m": -0.04836599337445164,
+     "real_turn_deg": -2.781951904296869
+    },
+    "1.5": {
+     "heading_err_deg": -0.7005077815836317,
+     "lateral_err_m": -0.12902574187236926,
+     "real_turn_deg": -3.904464721679693
+    }
+   },
+   "measured_decel_1s": 6.754637819723545
+  },
+  {
+   "v0": 25,
+   "ay_target": 3.0,
+   "steer": -0.0112,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.02133214749832362,
+     "lateral_err_m": 0.014638850436807651,
+     "real_turn_deg": 2.5932159423828125
+    },
+    "1.0": {
+     "heading_err_deg": -0.059070647455601664,
+     "lateral_err_m": 0.030920142094488685,
+     "real_turn_deg": 5.174896240234373
+    },
+    "1.5": {
+     "heading_err_deg": -0.10857443233526938,
+     "lateral_err_m": 0.03231153706045021,
+     "real_turn_deg": 7.745193481445321
+    }
+   },
+   "measured_decel_1s": 0.2475554850310786
+  },
+  {
+   "v0": 25,
+   "ay_target": 3.0,
+   "steer": 0.0112,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.020372471853957082,
+     "lateral_err_m": -0.014905837525854648,
+     "real_turn_deg": -2.5225830078124916
+    },
+    "1.0": {
+     "heading_err_deg": 0.049110947473463326,
+     "lateral_err_m": -0.03443724291664235,
+     "real_turn_deg": -5.045303344726576
+    },
+    "1.5": {
+     "heading_err_deg": 0.07745566201895403,
+     "lateral_err_m": -0.05071271163095405,
+     "real_turn_deg": -7.566818237304696
+    }
+   },
+   "measured_decel_1s": -0.010885984968325602
+  },
+  {
+   "v0": 25,
+   "ay_target": 3.0,
+   "steer": -0.0112,
+   "brake": 0.5,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.14406050900766543,
+     "lateral_err_m": 0.012520393571829455,
+     "real_turn_deg": 2.6232452392578076
+    },
+    "1.0": {
+     "heading_err_deg": 0.3942167630776411,
+     "lateral_err_m": 0.05150552520245319,
+     "real_turn_deg": 5.195358276367198
+    },
+    "1.5": {
+     "heading_err_deg": 0.6046959656155648,
+     "lateral_err_m": 0.07233368966215704,
+     "real_turn_deg": 7.569534301757825
+    }
+   },
+   "measured_decel_1s": 4.270529858714525
+  },
+  {
+   "v0": 25,
+   "ay_target": 3.0,
+   "steer": 0.0112,
+   "brake": 0.5,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.14257433434671835,
+     "lateral_err_m": -0.012738818376272311,
+     "real_turn_deg": -2.633941650390609
+    },
+    "1.0": {
+     "heading_err_deg": -0.3860097530028309,
+     "lateral_err_m": -0.05129654169502249,
+     "real_turn_deg": -5.2108917236327965
+    },
+    "1.5": {
+     "heading_err_deg": -0.5972033339999675,
+     "lateral_err_m": -0.07359895441425245,
+     "real_turn_deg": -7.597015380859377
+    }
+   },
+   "measured_decel_1s": 4.20133076712764
+  },
+  {
+   "v0": 25,
+   "ay_target": 3.0,
+   "steer": -0.0112,
+   "brake": 1.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.27593429673001363,
+     "lateral_err_m": 0.014728613134820856,
+     "real_turn_deg": 2.6990661621093928
+    },
+    "1.0": {
+     "heading_err_deg": 0.9323086834187454,
+     "lateral_err_m": 0.08940239130741337,
+     "real_turn_deg": 5.4366302490234375
+    },
+    "1.5": {
+     "heading_err_deg": 1.3463773217796355,
+     "lateral_err_m": 0.24486357631470773,
+     "real_turn_deg": 7.583526611328141
+    }
+   },
+   "measured_decel_1s": 6.78790251237379
+  },
+  {
+   "v0": 25,
+   "ay_target": 3.0,
+   "steer": 0.0112,
+   "brake": 1.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.2872772215952023,
+     "lateral_err_m": -0.015457731290346005,
+     "real_turn_deg": -2.765197753906236
+    },
+    "1.0": {
+     "heading_err_deg": -0.9600600057642331,
+     "lateral_err_m": -0.09579157106873085,
+     "real_turn_deg": -5.571258544921861
+    },
+    "1.5": {
+     "heading_err_deg": -1.422139389813207,
+     "lateral_err_m": -0.25837400716505304,
+     "real_turn_deg": -7.821136474609378
+    }
+   },
+   "measured_decel_1s": 6.778749112096186
+  },
+  {
+   "v0": 25,
+   "ay_target": 4.5,
+   "steer": -0.0169,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.03357609297075899,
+     "lateral_err_m": 0.018853665598809848,
+     "real_turn_deg": 3.8973083496093985
+    },
+    "1.0": {
+     "heading_err_deg": -0.09044657325216057,
+     "lateral_err_m": 0.039149885257081206,
+     "real_turn_deg": 7.776443481445326
+    }
+   },
+   "measured_decel_1s": 0.24905259081055675
+  },
+  {
+   "v0": 25,
+   "ay_target": 4.5,
+   "steer": 0.0169,
+   "brake": 0.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.032638603662939455,
+     "lateral_err_m": -0.01872429719614485,
+     "real_turn_deg": -3.795028686523417
+    },
+    "1.0": {
+     "heading_err_deg": 0.0766362081952431,
+     "lateral_err_m": -0.04462701069055474,
+     "real_turn_deg": -7.589111328124985
+    }
+   },
+   "measured_decel_1s": -0.006900422082885882
+  },
+  {
+   "v0": 25,
+   "ay_target": 4.5,
+   "steer": -0.0169,
+   "brake": 0.5,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.21278824099013802,
+     "lateral_err_m": 0.017181319328483883,
+     "real_turn_deg": 3.943771362304703
+    },
+    "1.0": {
+     "heading_err_deg": 0.5915298812173335,
+     "lateral_err_m": 0.07060019555447329,
+     "real_turn_deg": 7.8149414062500036
+    }
+   },
+   "measured_decel_1s": 4.326943836695115
+  },
+  {
+   "v0": 25,
+   "ay_target": 4.5,
+   "steer": 0.0169,
+   "brake": 0.5,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.20905648865883839,
+     "lateral_err_m": -0.01651790051916366,
+     "real_turn_deg": -3.94525146484375
+    },
+    "1.0": {
+     "heading_err_deg": -0.5802104589060832,
+     "lateral_err_m": -0.07011799038895922,
+     "real_turn_deg": -7.812988281250019
+    }
+   },
+   "measured_decel_1s": 4.305272207682528
+  },
+  {
+   "v0": 25,
+   "ay_target": 4.5,
+   "steer": -0.0169,
+   "brake": 1.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": 0.41177065827645215,
+     "lateral_err_m": 0.0205027985469284,
+     "real_turn_deg": 4.055725097656228
+    },
+    "1.0": {
+     "heading_err_deg": 1.4062899028181015,
+     "lateral_err_m": 0.12894776880563943,
+     "real_turn_deg": 8.17773437499999
+    },
+    "1.5": {
+     "heading_err_deg": 2.0252154467142347,
+     "lateral_err_m": 0.3595607195314139,
+     "real_turn_deg": 11.397003173828113
+    }
+   },
+   "measured_decel_1s": 6.8295776244643775
+  },
+  {
+   "v0": 25,
+   "ay_target": 4.5,
+   "steer": 0.0169,
+   "brake": 1.0,
+   "abort": "limit: lateral offset",
+   "errors": {
+    "0.5": {
+     "heading_err_deg": -0.4220406447968781,
+     "lateral_err_m": -0.02025344318843126,
+     "real_turn_deg": -4.122497558593744
+    },
+    "1.0": {
+     "heading_err_deg": -1.4380095211796102,
+     "lateral_err_m": -0.13430107952868492,
+     "real_turn_deg": -8.31854248046874
+    },
+    "1.5": {
+     "heading_err_deg": -2.1007509312999573,
+     "lateral_err_m": -0.37292848057057637,
+     "real_turn_deg": -11.637008666992179
+    }
+   },
+   "measured_decel_1s": 6.837024282416561
+  }
+ ]
+}

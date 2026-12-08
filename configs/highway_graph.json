@@ -1,0 +1,1340 @@
+{
+  "filename": "network_graph.xodr",
+  "name": "network_graph",
+  "ego_spawn": {
+    "road_id": 1,
+    "lane_id": -2,
+    "s": 50.0
+  },
+  "spawn": {
+    "road_id": 1,
+    "lane_id": -2,
+    "s": 50.0
+  },
+  "main_road_ids": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "ramp_road_ids": [
+    2025,
+    2026,
+    2027,
+    2035,
+    2036,
+    2037,
+    2001,
+    2002,
+    2003,
+    2011,
+    2012,
+    2013,
+    2014,
+    2021,
+    2022,
+    2023,
+    2024,
+    2031,
+    2032,
+    2033
+  ],
+  "road_lengths": {
+    "1": 130.8996938995748,
+    "2": 14.999999999999902,
+    "3": 755.3981633974485,
+    "4": 14.999999999999902,
+    "5": 654.4984694978737,
+    "6": 1000.0,
+    "7": 1000.0,
+    "2025": 150.04898857253949,
+    "2026": 150.0,
+    "2027": 150.0,
+    "2035": 150.04898857253949,
+    "2036": 150.0,
+    "2037": 150.0,
+    "2001": 181.53366231417166,
+    "2002": 563.0597789016215,
+    "2003": 181.53366231417166,
+    "2011": 60.0,
+    "2012": 1840.0,
+    "2013": 1364.7122684029712,
+    "2014": 60.0,
+    "2021": 60.0,
+    "2022": 1618.8715337619506,
+    "2023": 60.0,
+    "2024": 150.0,
+    "2031": 157.13425491472032,
+    "2032": 551.2610409014545,
+    "2033": 157.13425491472026
+  },
+  "road_to_highway": {
+    "1": "A",
+    "2": "A",
+    "3": "A",
+    "4": "A",
+    "5": "A",
+    "6": "B",
+    "7": "C"
+  },
+  "road_lane_counts": {
+    "1": 3,
+    "2": 3,
+    "3": 3,
+    "4": 3,
+    "5": 3,
+    "6": 3,
+    "7": 3,
+    "2025": 1,
+    "2026": 1,
+    "2027": 1,
+    "2035": 1,
+    "2036": 1,
+    "2037": 1,
+    "2001": 2,
+    "2002": 2,
+    "2003": 2,
+    "2011": 2,
+    "2012": 2,
+    "2013": 2,
+    "2014": 2,
+    "2021": 2,
+    "2022": 2,
+    "2023": 2,
+    "2024": 2,
+    "2031": 2,
+    "2032": 2,
+    "2033": 2
+  },
+  "road_to_transfer": {
+    "2001": "A_to_B",
+    "2002": "A_to_B",
+    "2003": "A_to_B",
+    "2011": "A_to_C",
+    "2012": "A_to_C",
+    "2013": "A_to_C",
+    "2014": "A_to_C",
+    "2025": "B_to_C",
+    "2026": "B_to_C",
+    "2027": "B_to_C",
+    "2021": "B_to_C",
+    "2022": "B_to_C",
+    "2023": "B_to_C",
+    "2024": "B_to_C",
+    "2035": "C_to_A",
+    "2036": "C_to_A",
+    "2037": "C_to_A",
+    "2031": "C_to_A",
+    "2032": "C_to_A",
+    "2033": "C_to_A"
+  },
+  "transfer_ramps": [
+    {
+      "id": "A_to_B",
+      "source": "A",
+      "target": "B",
+      "road_ids": [
+        2001,
+        2002,
+        2003
+      ],
+      "ramp_road_ids": [
+        2001,
+        2002,
+        2003
+      ],
+      "ordered_road_ids": [
+        2001,
+        2002,
+        2003
+      ],
+      "lane_paths": [],
+      "incoming_road": 1,
+      "fork_main_road": 2,
+      "through_road": 3,
+      "merge_main_road": 6,
+      "rejoin_road": 6,
+      "ramp_spawn": {
+        "road_id": 2002,
+        "lane_id": -1,
+        "s": 50.0
+      },
+      "exit_lane_map": {
+        "-2": -1,
+        "-3": -2
+      },
+      "entry_connections": {
+        "-2": {
+          "road_id": 2001,
+          "lane_id": -1
+        },
+        "-3": {
+          "road_id": 2001,
+          "lane_id": -2
+        }
+      },
+      "merge_lane_map": {
+        "-1": -2,
+        "-2": -3
+      },
+      "junction_ids": [
+        200,
+        201
+      ],
+      "exit_required": false,
+      "length_m": 926.1271035299649,
+      "geometry_types": [
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3"
+      ]
+    },
+    {
+      "id": "A_to_C",
+      "source": "A",
+      "target": "C",
+      "road_ids": [
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "ramp_road_ids": [
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "ordered_road_ids": [
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "lane_paths": [],
+      "incoming_road": 1,
+      "fork_main_road": 2,
+      "through_road": 3,
+      "merge_main_road": 7,
+      "rejoin_road": 7,
+      "ramp_spawn": {
+        "road_id": 2012,
+        "lane_id": -1,
+        "s": 50.0
+      },
+      "exit_lane_map": {
+        "-2": -1,
+        "-3": -2
+      },
+      "entry_connections": {
+        "-2": {
+          "road_id": 2011,
+          "lane_id": -1
+        },
+        "-3": {
+          "road_id": 2011,
+          "lane_id": -2
+        }
+      },
+      "merge_lane_map": {
+        "-1": -2,
+        "-2": -3
+      },
+      "junction_ids": [
+        200,
+        205
+      ],
+      "exit_required": false,
+      "length_m": 3324.712268402971,
+      "geometry_types": [
+        "line",
+        "line",
+        "arc",
+        "arc"
+      ]
+    },
+    {
+      "id": "B_to_C",
+      "source": "B",
+      "target": "C",
+      "road_ids": [
+        2025,
+        2026,
+        2027,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "ramp_road_ids": [
+        2025,
+        2026,
+        2027,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "ordered_road_ids": [
+        2026,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "lane_paths": [
+        {
+          "from_lane": -1,
+          "to_lane": -2,
+          "road_ids": [
+            2025,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "length_m": 2038.92052233449
+        },
+        {
+          "from_lane": -2,
+          "to_lane": -2,
+          "road_ids": [
+            2026,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "length_m": 2038.8715337619506
+        },
+        {
+          "from_lane": -3,
+          "to_lane": -3,
+          "road_ids": [
+            2027,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "length_m": 2038.8715337619506
+        }
+      ],
+      "incoming_road": 6,
+      "fork_main_road": null,
+      "through_road": null,
+      "merge_main_road": 7,
+      "rejoin_road": 7,
+      "ramp_spawn": {
+        "road_id": 2022,
+        "lane_id": -1,
+        "s": 50.0
+      },
+      "exit_lane_map": {
+        "-1": -1,
+        "-2": -1,
+        "-3": -1
+      },
+      "entry_connections": {
+        "-1": {
+          "road_id": 2025,
+          "lane_id": -1
+        },
+        "-2": {
+          "road_id": 2026,
+          "lane_id": -1
+        },
+        "-3": {
+          "road_id": 2027,
+          "lane_id": -1
+        }
+      },
+      "merge_lane_map": {
+        "-1": -2,
+        "-2": -3
+      },
+      "junction_ids": [
+        204,
+        205
+      ],
+      "exit_required": true,
+      "length_m": 2038.8715337619506,
+      "geometry_types": [
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3",
+        "arc",
+        "arc",
+        "arc",
+        "line"
+      ]
+    },
+    {
+      "id": "C_to_A",
+      "source": "C",
+      "target": "A",
+      "road_ids": [
+        2035,
+        2036,
+        2037,
+        2031,
+        2032,
+        2033
+      ],
+      "ramp_road_ids": [
+        2035,
+        2036,
+        2037,
+        2031,
+        2032,
+        2033
+      ],
+      "ordered_road_ids": [
+        2036,
+        2031,
+        2032,
+        2033
+      ],
+      "lane_paths": [
+        {
+          "from_lane": -1,
+          "to_lane": -2,
+          "road_ids": [
+            2035,
+            2031,
+            2032,
+            2033
+          ],
+          "length_m": 1015.5785393034346
+        },
+        {
+          "from_lane": -2,
+          "to_lane": -2,
+          "road_ids": [
+            2036,
+            2031,
+            2032,
+            2033
+          ],
+          "length_m": 1015.5295507308952
+        },
+        {
+          "from_lane": -3,
+          "to_lane": -3,
+          "road_ids": [
+            2037,
+            2031,
+            2032,
+            2033
+          ],
+          "length_m": 1015.5295507308952
+        }
+      ],
+      "incoming_road": 7,
+      "fork_main_road": null,
+      "through_road": null,
+      "merge_main_road": 4,
+      "rejoin_road": 5,
+      "ramp_spawn": {
+        "road_id": 2032,
+        "lane_id": -1,
+        "s": 50.0
+      },
+      "exit_lane_map": {
+        "-1": -1,
+        "-2": -1,
+        "-3": -1
+      },
+      "entry_connections": {
+        "-1": {
+          "road_id": 2035,
+          "lane_id": -1
+        },
+        "-2": {
+          "road_id": 2036,
+          "lane_id": -1
+        },
+        "-3": {
+          "road_id": 2037,
+          "lane_id": -1
+        }
+      },
+      "merge_lane_map": {
+        "-1": -2,
+        "-2": -3
+      },
+      "junction_ids": [
+        206,
+        207
+      ],
+      "exit_required": true,
+      "length_m": 1015.5295507308952,
+      "geometry_types": [
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3"
+      ]
+    }
+  ],
+  "interchanges": [
+    {
+      "id": "A_to_B",
+      "source": "A",
+      "target": "B",
+      "road_ids": [
+        2001,
+        2002,
+        2003
+      ],
+      "ramp_road_ids": [
+        2001,
+        2002,
+        2003
+      ],
+      "ordered_road_ids": [
+        2001,
+        2002,
+        2003
+      ],
+      "lane_paths": [],
+      "incoming_road": 1,
+      "fork_main_road": 2,
+      "through_road": 3,
+      "merge_main_road": 6,
+      "rejoin_road": 6,
+      "ramp_spawn": {
+        "road_id": 2002,
+        "lane_id": -1,
+        "s": 50.0
+      },
+      "exit_lane_map": {
+        "-2": -1,
+        "-3": -2
+      },
+      "entry_connections": {
+        "-2": {
+          "road_id": 2001,
+          "lane_id": -1
+        },
+        "-3": {
+          "road_id": 2001,
+          "lane_id": -2
+        }
+      },
+      "merge_lane_map": {
+        "-1": -2,
+        "-2": -3
+      },
+      "junction_ids": [
+        200,
+        201
+      ],
+      "exit_required": false,
+      "length_m": 926.1271035299649,
+      "geometry_types": [
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3"
+      ]
+    },
+    {
+      "id": "A_to_C",
+      "source": "A",
+      "target": "C",
+      "road_ids": [
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "ramp_road_ids": [
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "ordered_road_ids": [
+        2011,
+        2012,
+        2013,
+        2014
+      ],
+      "lane_paths": [],
+      "incoming_road": 1,
+      "fork_main_road": 2,
+      "through_road": 3,
+      "merge_main_road": 7,
+      "rejoin_road": 7,
+      "ramp_spawn": {
+        "road_id": 2012,
+        "lane_id": -1,
+        "s": 50.0
+      },
+      "exit_lane_map": {
+        "-2": -1,
+        "-3": -2
+      },
+      "entry_connections": {
+        "-2": {
+          "road_id": 2011,
+          "lane_id": -1
+        },
+        "-3": {
+          "road_id": 2011,
+          "lane_id": -2
+        }
+      },
+      "merge_lane_map": {
+        "-1": -2,
+        "-2": -3
+      },
+      "junction_ids": [
+        200,
+        205
+      ],
+      "exit_required": false,
+      "length_m": 3324.712268402971,
+      "geometry_types": [
+        "line",
+        "line",
+        "arc",
+        "arc"
+      ]
+    },
+    {
+      "id": "B_to_C",
+      "source": "B",
+      "target": "C",
+      "road_ids": [
+        2025,
+        2026,
+        2027,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "ramp_road_ids": [
+        2025,
+        2026,
+        2027,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "ordered_road_ids": [
+        2026,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "lane_paths": [
+        {
+          "from_lane": -1,
+          "to_lane": -2,
+          "road_ids": [
+            2025,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "length_m": 2038.92052233449
+        },
+        {
+          "from_lane": -2,
+          "to_lane": -2,
+          "road_ids": [
+            2026,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "length_m": 2038.8715337619506
+        },
+        {
+          "from_lane": -3,
+          "to_lane": -3,
+          "road_ids": [
+            2027,
+            2021,
+            2022,
+            2023,
+            2024
+          ],
+          "length_m": 2038.8715337619506
+        }
+      ],
+      "incoming_road": 6,
+      "fork_main_road": null,
+      "through_road": null,
+      "merge_main_road": 7,
+      "rejoin_road": 7,
+      "ramp_spawn": {
+        "road_id": 2022,
+        "lane_id": -1,
+        "s": 50.0
+      },
+      "exit_lane_map": {
+        "-1": -1,
+        "-2": -1,
+        "-3": -1
+      },
+      "entry_connections": {
+        "-1": {
+          "road_id": 2025,
+          "lane_id": -1
+        },
+        "-2": {
+          "road_id": 2026,
+          "lane_id": -1
+        },
+        "-3": {
+          "road_id": 2027,
+          "lane_id": -1
+        }
+      },
+      "merge_lane_map": {
+        "-1": -2,
+        "-2": -3
+      },
+      "junction_ids": [
+        204,
+        205
+      ],
+      "exit_required": true,
+      "length_m": 2038.8715337619506,
+      "geometry_types": [
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3",
+        "arc",
+        "arc",
+        "arc",
+        "line"
+      ]
+    },
+    {
+      "id": "C_to_A",
+      "source": "C",
+      "target": "A",
+      "road_ids": [
+        2035,
+        2036,
+        2037,
+        2031,
+        2032,
+        2033
+      ],
+      "ramp_road_ids": [
+        2035,
+        2036,
+        2037,
+        2031,
+        2032,
+        2033
+      ],
+      "ordered_road_ids": [
+        2036,
+        2031,
+        2032,
+        2033
+      ],
+      "lane_paths": [
+        {
+          "from_lane": -1,
+          "to_lane": -2,
+          "road_ids": [
+            2035,
+            2031,
+            2032,
+            2033
+          ],
+          "length_m": 1015.5785393034346
+        },
+        {
+          "from_lane": -2,
+          "to_lane": -2,
+          "road_ids": [
+            2036,
+            2031,
+            2032,
+            2033
+          ],
+          "length_m": 1015.5295507308952
+        },
+        {
+          "from_lane": -3,
+          "to_lane": -3,
+          "road_ids": [
+            2037,
+            2031,
+            2032,
+            2033
+          ],
+          "length_m": 1015.5295507308952
+        }
+      ],
+      "incoming_road": 7,
+      "fork_main_road": null,
+      "through_road": null,
+      "merge_main_road": 4,
+      "rejoin_road": 5,
+      "ramp_spawn": {
+        "road_id": 2032,
+        "lane_id": -1,
+        "s": 50.0
+      },
+      "exit_lane_map": {
+        "-1": -1,
+        "-2": -1,
+        "-3": -1
+      },
+      "entry_connections": {
+        "-1": {
+          "road_id": 2035,
+          "lane_id": -1
+        },
+        "-2": {
+          "road_id": 2036,
+          "lane_id": -1
+        },
+        "-3": {
+          "road_id": 2037,
+          "lane_id": -1
+        }
+      },
+      "merge_lane_map": {
+        "-1": -2,
+        "-2": -3
+      },
+      "junction_ids": [
+        206,
+        207
+      ],
+      "exit_required": true,
+      "length_m": 1015.5295507308952,
+      "geometry_types": [
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3",
+        "paramPoly3"
+      ]
+    }
+  ],
+  "ego_highway_route": [
+    "A",
+    "B",
+    "C"
+  ],
+  "main_length_m": 3570.7963267948967,
+  "total_reference_length_m": 11476.134760365758,
+  "main_lanes": 3,
+  "ramp_lanes": 2,
+  "lane_width_m": 3.5,
+  "curve_radius_m": 250.0,
+  "geometry_model": "One circular mainline A and straight mainlines B/C, joined by curved two-lane ramps. Constant-width 3-to-2 zipper adapters connect every B/C lane without road ends; merging paths and simplified tangent forks/merges contain local lane-path conflicts.",
+  "highways": [
+    {
+      "id": "A",
+      "shape": "loop",
+      "lanes": 3,
+      "road_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "anchor": {
+        "road_id": 1,
+        "lane_id": -2,
+        "s": 50.0
+      },
+      "length_m": 1570.7963267948965
+    },
+    {
+      "id": "B",
+      "shape": "straight",
+      "lanes": 3,
+      "road_ids": [
+        6
+      ],
+      "anchor": {
+        "road_id": 6,
+        "lane_id": -2,
+        "s": 50.0
+      },
+      "length_m": 1000.0
+    },
+    {
+      "id": "C",
+      "shape": "straight",
+      "lanes": 3,
+      "road_ids": [
+        7
+      ],
+      "anchor": {
+        "road_id": 7,
+        "lane_id": -2,
+        "s": 50.0
+      },
+      "length_m": 1000.0
+    }
+  ],
+  "terminal_lanes": [],
+  "excluded_spawn_lanes": [],
+  "exit_required_highways": [
+    "B",
+    "C"
+  ],
+  "graph": {
+    "schema_version": 3,
+    "units": {
+      "distance": "m",
+      "angle": "rad",
+      "speed": "m/s"
+    },
+    "coordinate_frame": {
+      "geometry": "OpenDRIVE x/y, z up",
+      "carla": "x=x_odr, y=-y_odr, z=z_odr"
+    },
+    "length_basis": "opendrive_reference_s",
+    "geometry_model": "One circular mainline A and straight mainlines B/C, joined by curved two-lane ramps. Constant-width 3-to-2 zipper adapters connect every B/C lane without road ends; merging paths and simplified tangent forks/merges contain local lane-path conflicts.",
+    "nodes": [
+      {
+        "id": "A_exit",
+        "highway_id": "A",
+        "shape": "loop",
+        "anchor": {
+          "road_id": 1,
+          "lane_id": -2,
+          "s": 130.7996938995748
+        }
+      },
+      {
+        "id": "A_merge",
+        "highway_id": "A",
+        "shape": "loop",
+        "anchor": {
+          "road_id": 5,
+          "lane_id": -2,
+          "s": 0.1
+        }
+      },
+      {
+        "id": "B_entry",
+        "highway_id": "B",
+        "shape": "straight",
+        "anchor": {
+          "road_id": 6,
+          "lane_id": -2,
+          "s": 0.1
+        }
+      },
+      {
+        "id": "B_exit",
+        "highway_id": "B",
+        "shape": "straight",
+        "anchor": {
+          "road_id": 6,
+          "lane_id": -2,
+          "s": 999.9
+        }
+      },
+      {
+        "id": "C_entry",
+        "highway_id": "C",
+        "shape": "straight",
+        "anchor": {
+          "road_id": 7,
+          "lane_id": -2,
+          "s": 0.1
+        }
+      },
+      {
+        "id": "C_exit",
+        "highway_id": "C",
+        "shape": "straight",
+        "anchor": {
+          "road_id": 7,
+          "lane_id": -2,
+          "s": 999.9
+        }
+      }
+    ],
+    "edges": [
+      {
+        "id": "A_forward",
+        "from": "A_exit",
+        "to": "A_merge",
+        "kind": "mainline",
+        "highway_id": "A",
+        "lanes": 3,
+        "road_ids": [
+          2,
+          3,
+          4
+        ],
+        "length_m": 785.3981633974482
+      },
+      {
+        "id": "A_return",
+        "from": "A_merge",
+        "to": "A_exit",
+        "kind": "mainline",
+        "highway_id": "A",
+        "lanes": 3,
+        "road_ids": [
+          5,
+          1
+        ],
+        "length_m": 785.3981633974485
+      },
+      {
+        "id": "B_straight",
+        "from": "B_entry",
+        "to": "B_exit",
+        "kind": "mainline",
+        "highway_id": "B",
+        "lanes": 3,
+        "road_ids": [
+          6
+        ],
+        "length_m": 1000.0
+      },
+      {
+        "id": "C_straight",
+        "from": "C_entry",
+        "to": "C_exit",
+        "kind": "mainline",
+        "highway_id": "C",
+        "lanes": 3,
+        "road_ids": [
+          7
+        ],
+        "length_m": 1000.0
+      },
+      {
+        "id": "A_to_B",
+        "from": "A_exit",
+        "to": "B_entry",
+        "kind": "transfer",
+        "highway_id": null,
+        "lanes": 2,
+        "road_ids": [
+          2001,
+          2002,
+          2003
+        ],
+        "length_m": 926.1271035299649,
+        "ordered_road_ids": [
+          2001,
+          2002,
+          2003
+        ],
+        "lane_paths": [],
+        "entry_connections": {
+          "-2": {
+            "road_id": 2001,
+            "lane_id": -1
+          },
+          "-3": {
+            "road_id": 2001,
+            "lane_id": -2
+          }
+        },
+        "lane_connections": {
+          "entry": {
+            "-2": -1,
+            "-3": -2
+          },
+          "exit": {
+            "-1": -2,
+            "-2": -3
+          }
+        }
+      },
+      {
+        "id": "A_to_C",
+        "from": "A_exit",
+        "to": "C_entry",
+        "kind": "transfer",
+        "highway_id": null,
+        "lanes": 2,
+        "road_ids": [
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "length_m": 3324.712268402971,
+        "ordered_road_ids": [
+          2011,
+          2012,
+          2013,
+          2014
+        ],
+        "lane_paths": [],
+        "entry_connections": {
+          "-2": {
+            "road_id": 2011,
+            "lane_id": -1
+          },
+          "-3": {
+            "road_id": 2011,
+            "lane_id": -2
+          }
+        },
+        "lane_connections": {
+          "entry": {
+            "-2": -1,
+            "-3": -2
+          },
+          "exit": {
+            "-1": -2,
+            "-2": -3
+          }
+        }
+      },
+      {
+        "id": "B_to_C",
+        "from": "B_exit",
+        "to": "C_entry",
+        "kind": "transfer",
+        "highway_id": null,
+        "lanes": 2,
+        "road_ids": [
+          2025,
+          2026,
+          2027,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "length_m": 2038.8715337619506,
+        "ordered_road_ids": [
+          2026,
+          2021,
+          2022,
+          2023,
+          2024
+        ],
+        "lane_paths": [
+          {
+            "from_lane": -1,
+            "to_lane": -2,
+            "road_ids": [
+              2025,
+              2021,
+              2022,
+              2023,
+              2024
+            ],
+            "length_m": 2038.92052233449
+          },
+          {
+            "from_lane": -2,
+            "to_lane": -2,
+            "road_ids": [
+              2026,
+              2021,
+              2022,
+              2023,
+              2024
+            ],
+            "length_m": 2038.8715337619506
+          },
+          {
+            "from_lane": -3,
+            "to_lane": -3,
+            "road_ids": [
+              2027,
+              2021,
+              2022,
+              2023,
+              2024
+            ],
+            "length_m": 2038.8715337619506
+          }
+        ],
+        "entry_connections": {
+          "-1": {
+            "road_id": 2025,
+            "lane_id": -1
+          },
+          "-2": {
+            "road_id": 2026,
+            "lane_id": -1
+          },
+          "-3": {
+            "road_id": 2027,
+            "lane_id": -1
+          }
+        },
+        "lane_connections": {
+          "entry": {
+            "-1": -1,
+            "-2": -1,
+            "-3": -1
+          },
+          "exit": {
+            "-1": -2,
+            "-2": -3
+          }
+        }
+      },
+      {
+        "id": "C_to_A",
+        "from": "C_exit",
+        "to": "A_merge",
+        "kind": "transfer",
+        "highway_id": null,
+        "lanes": 2,
+        "road_ids": [
+          2035,
+          2036,
+          2037,
+          2031,
+          2032,
+          2033
+        ],
+        "length_m": 1015.5295507308952,
+        "ordered_road_ids": [
+          2036,
+          2031,
+          2032,
+          2033
+        ],
+        "lane_paths": [
+          {
+            "from_lane": -1,
+            "to_lane": -2,
+            "road_ids": [
+              2035,
+              2031,
+              2032,
+              2033
+            ],
+            "length_m": 1015.5785393034346
+          },
+          {
+            "from_lane": -2,
+            "to_lane": -2,
+            "road_ids": [
+              2036,
+              2031,
+              2032,
+              2033
+            ],
+            "length_m": 1015.5295507308952
+          },
+          {
+            "from_lane": -3,
+            "to_lane": -3,
+            "road_ids": [
+              2037,
+              2031,
+              2032,
+              2033
+            ],
+            "length_m": 1015.5295507308952
+          }
+        ],
+        "entry_connections": {
+          "-1": {
+            "road_id": 2035,
+            "lane_id": -1
+          },
+          "-2": {
+            "road_id": 2036,
+            "lane_id": -1
+          },
+          "-3": {
+            "road_id": 2037,
+            "lane_id": -1
+          }
+        },
+        "lane_connections": {
+          "entry": {
+            "-1": -1,
+            "-2": -1,
+            "-3": -1
+          },
+          "exit": {
+            "-1": -2,
+            "-2": -3
+          }
+        }
+      }
+    ],
+    "highways": [
+      {
+        "id": "A",
+        "shape": "loop",
+        "lanes": 3,
+        "road_ids": [
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "anchor": {
+          "road_id": 1,
+          "lane_id": -2,
+          "s": 50.0
+        },
+        "length_m": 1570.7963267948965
+      },
+      {
+        "id": "B",
+        "shape": "straight",
+        "lanes": 3,
+        "road_ids": [
+          6
+        ],
+        "anchor": {
+          "road_id": 6,
+          "lane_id": -2,
+          "s": 50.0
+        },
+        "length_m": 1000.0
+      },
+      {
+        "id": "C",
+        "shape": "straight",
+        "lanes": 3,
+        "road_ids": [
+          7
+        ],
+        "anchor": {
+          "road_id": 7,
+          "lane_id": -2,
+          "s": 50.0
+        },
+        "length_m": 1000.0
+      }
+    ],
+    "default_highway_route": [
+      "A",
+      "B",
+      "C"
+    ],
+    "terminal_lanes": [],
+    "road_ids_basis": "Transfer road_ids are an inventory of parallel adapters plus shared roads; ordered_road_ids is the source-lane-2 path; lane_paths describes each adapter path.",
+    "transfer_lane_restriction": "All B/C lanes enter a ramp; source lanes -1/-2 zipper-merge into ramp -1 and source lane -3 enters ramp -2. A lane -1 circulates on A."
+  }
+}

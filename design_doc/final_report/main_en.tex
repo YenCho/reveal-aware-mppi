@@ -1,0 +1,136 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=1.5cm,top=1.3cm,bottom=1.3cm]{geometry}
+\usepackage{fontspec}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array,multirow}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\small\color{black!60}Reveal-aware MPPI final report \,|\, \thepage}
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.4em}{}
+\titlespacing*{\section}{0pt}{7pt}{2pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\pp}[1]{\textbf{#1}\ }
+\newcommand{\st}[1]{\texttt{\small #1}}
+\input{numbers.tex}
+
+\begin{document}
+
+{\LARGE\bfseries Reveal-Aware MPPI for Sudden Highway Hazards}\\[2pt]
+{\small December 2026 \quad Yeonwoo Cho, Junhyeong Kwon (Team MPPIlot) \quad Smart Autonomous Driving System Control \quad CARLA 0.9.16 \quad Code: \st{github.com/YenCho/reveal-aware-mppi}}
+
+\pp{Decision.}
+By the criteria fixed in the design document (\st{design\_doc/v1\_submit}, 11 November) before any result was seen, \textbf{we keep B1} (\st{keep\_b1}).
+In the Town13 locked test of 1,080 runs (120 scenes $\times$ 3 seeds $\times$ B1, L1, L2), L1 cut mainline (H1) road departures from 29 to 17 runs. It did not show fewer H1 contacts (3 wins, 2 losses, 32 ties; one-sided sign test $p=0.50$) and failed the completion (44 $\to$ 15 runs) and latency (p99 49.3 $\to$ 69.3\,ms) criteria. The learned L2 did not beat B1 either.
+All \NDep{} road departures happened after at least 1\,s of \st{INFEASIBLE}, during the harness fallback that brakes fully while holding the steering.
+
+\section{Final answers to the four questions}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}P{1.9cm} L L@{}}
+\toprule
+Question & Final answer & Why \\
+\midrule
+What data? & Synthetic CARLA 0.9.16 scenes: Town12 train 400 and dev 80; Town13, an unseen map, test 120 (40 each of H1 mainline, H2a merge, H2b exit). Avoidability labels (78/120) were fixed before any controller ran. Real highD and exiD trajectories were used only to test Hypothesis A (constant-velocity prediction). & Real data almost never contains the moment a stopped obstacle becomes visible. Controlling the reveal time and TTC needs synthetic scenes, and splitting maps tests on an unseen road. \\
+What model? & \textbf{Keep B1}, the fixed-quota 4-maneuver (keep, brake, left, right) MPPI of Bertipaglia et al.\ (2025). Candidate L1 adds to B1 a detector that the previous plan became invalid (cost $\times 2$, colliding path, $<$10\% valid samples, ESS collapse), a centre reset, 2$\times$ wider sampling for 3 cycles, and ESS-based quotas (at least 8 per maneuver). L2 predicts B1's maneuver centres with an MLP. & Both L1 and L2 failed the fixed criteria (Section 2). On dev, pure MPPI (B0) had 15 H1 contact runs and B1 had 2, so B1 is the baseline. \\
+Trained how? & L1 is not trained; its thresholds were tuned on Town12 dev only and frozen before the test. L2 is a 2-layer MLP trained offline on CEM teacher paths from Town12. & Hypothesis C failed at M0 (L1 already had 0 $<$ 5 avoidable dev contacts), so L2 left the decision path and ran on Town13 only as a comparison. \\
+Validated how? & Town13, 120 scenes $\times$ seeds 101/202/303, judged per family without pooling: contacts by a one-sided sign test over avoidable scenes (5\%), zero road departures, completions $\geq$ B1, p99 $\leq$ 50\,ms and deadline misses $\leq$ 1\%. Contacts come from CARLA's collision sensor. & Runs of the same scene are correlated, so the scene is the sample unit. The simulator, not the planner's own prediction, must judge contacts. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{Quantitative results (Town13 locked test)}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}l l r r r r r X@{}}
+\toprule
+Family (avoid.) & Ctrl & Contacts$^\ast$ & Sign test W/L/T ($p$) & Depart. & Compl. & p50 / p99 [ms] & Failed criteria \\
+\midrule
+\multirow{3}{*}{H1 (37/40)} & B1 & 5 & -- & 29 & 44 & 31.3 / 49.3 & baseline \\
+ & L1 & 5 & 3/2/32 (0.50) & \textbf{17} & 15 & 37.5 / 69.3 & all four \\
+ & L2 & 5 & 2/2/33 (1.00) & 35 & 43 & 31.8 / 59.8 & all four \\
+\midrule
+\multirow{3}{*}{H2a (13/40)} & B1 & 3 & -- & 43 & 0 & 32.2 / 40.7 & baseline \\
+ & L1 & 3 & 0/0/13 (1.00) & 43 & 0 & 32.5 / 42.4 & departure \\
+ & L2 & 3 & 0/0/13 (1.00) & 42 & 0 & 32.5 / 41.5 & departure \\
+\midrule
+\multirow{3}{*}{H2b (28/40)} & B1 & 0 & -- & 5 & 3 & 33.3 / 42.5 & baseline \\
+ & L1 & 0 & 0/0/28 (1.00) & 9 & 3 & 38.8 / 43.9 & departure \\
+ & L2 & 0 & 0/0/28 (1.00) & 4 & 0 & 33.3 / 42.6 & departure, completion \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{-4pt}
+{\small $^\ast$Contact runs on avoidable scenes. Departures and completions are run counts (120 runs per family). Source: gate reports in \st{outputs/stage2/}, recomputed by \st{bash reproduce.sh}.}
+
+\textbf{Sample size.} Only 5 avoidable H1 scenes had differing outcomes, fewer than the minimum of 8 the design document required. Following its wording we report that ``this sample did not demonstrate an improvement'', not that L1 has no effect.
+L1's fewer departures came with fewer completions, because L1 stops in front of the obstacle more often.
+79\% (114/144) of H1 deadline misses came from one scene (\st{test-h1-011}); without it L1's p99 is 44.3\,ms. Still, L1's base cycle cost (p50) is 6.2\,ms above B1's, which leaves little headroom.
+
+\section{Qualitative results (closed-loop bird's-eye video)}
+We re-ran the same scenes and seeds with an overhead camera and per-cycle traces. PhysX noise means a re-run does not always match the locked outcome, so we used only pairs where both B1 and L1 matched it. Decisions use the locked logs only.
+\begin{center}
+\includegraphics[width=0.92\textwidth]{fig/bev_final_frames.jpg}
+\end{center}
+\vspace{-6pt}
+{\small Last frames (left B1, right L1; colour = status each cycle: green \st{OK}, yellow \st{VERIFIED\_STOP}, red \st{INFEASIBLE}).
+(1) \st{test-h1-023} s303: B1 departs, L1 swerves past (locked: B1 departed 3/3, L1 0/3).
+(2) \st{test-h1-014} s202: B1 departs, L1 stops (B1 3/3, L1 0/3).
+(3) \st{test-h2b-026} s303, failure case: B1 stops with \st{VERIFIED\_STOP}; L1 departs after 22 cycles of \st{INFEASIBLE}.
+GIFs: \st{outputs/gifs/}.}
+
+\section{Why L1 failed}
+\pp{All 22 new failures reviewed.} Of the 22 runs where B1 passed and L1 failed, 17 followed one pattern: L1 stayed \st{OK}, then fell to \st{INFEASIBLE} without passing through \st{VERIFIED\_STOP}, and the harness braked with the steering still turned, leaving the road on a curve. The rest were deadline-miss chains (3), a late switch (1) and the tilt limit on a sloped ramp (1).
+
+\pp{Departures happen only after $\geq$ 1\,s of fallback braking.} Among the \NShort{} locked runs whose \st{INFEASIBLE} streaks were all shorter than 20 cycles (1\,s), none departed. All \NDep{} departures came after 20 cycles or more, equally for B1, L1 and L2. Per-cycle traces show the streaks were not a lack of compute time: the stop proof was attempted and failed in \FailShareBone\% (B1) and \FailShareLone\% (L1) of those cycles. In that state no braking plan could be verified to come to rest.
+
+\pp{L1 fails because it swerves harder.} In the \NFail{} new-failure pairs the median maximum heading change per run was \YawFailB° for B1 and \YawFailL° for L1. When the swerve succeeds it saves scenes where B1 departed (\NFix{} new-success pairs); when it is cut short, the car enters the fallback while turned and departs. Speed 1\,s after the reveal was similar (B1 \VFailB, L1 \VFailL\,m/s), so L1 did not fail by braking less.
+
+\pp{Noise.} Re-running the new-failure pairs reproduced L1's failure in only \ReproFailL/\NFail{} pairs. Three seeds per scene were not enough to separate the controllers.
+\begin{center}
+\includegraphics[width=0.49\textwidth]{fig/timeline_h1023_s303.pdf}\hfill
+\includegraphics[width=0.49\textwidth]{fig/timeline_h2b026_s303.pdf}
+\end{center}
+\vspace{-6pt}
+{\small Speed and status per cycle. Left \st{test-h1-023}: B1 departs from \st{INFEASIBLE}, L1 passes in \st{OK}. Right \st{test-h2b-026}: B1 stops in \st{VERIFIED\_STOP}, L1 departs from \st{INFEASIBLE}.}
+
+\section{Follow-up: two hypotheses for the departures (both rejected)}
+These experiments ran after the locked decision and do not change it; all tuning used Town12 dev.
+
+\pp{Hypothesis 1: once every sample of a maneuver dies it never returns, so the car steers hard.} We reset the centre of any maneuver with no valid samples for 0.25\,s, and limited weight concentration and the side maneuvers' lateral acceleration (3\,m/s$^2$) (\st{configs/l1\_recover*.yaml}, off by default). The mechanism fired in every run, but re-running the \HypOneN{} runs L1 newly failed gave \HypOneBase{} failures for the original, \HypOneRec{} with recovery and \HypOneRecM{} with recovery plus margin. The original L1 itself failed only \HypOneBase{} of \HypOneN{} on re-run, so a 1-run difference is noise. \textbf{Rejected.}
+
+\pp{Hypothesis 2: the vehicle model differs from the real car.} Stage 1 calibrated braking and steering only separately, so we ran 86 new CARLA trials braking with the steering held. At large steering the model (friction 0.95) predicted less turning than the car did: the 0.5\,s heading-error RMS was \GripRmsCfg° and was smallest, \GripRmsFit°, at friction 1.7, so the car has more grip than the model. With that calibration, Town12 dev (80 scenes) departures went from \GripDevBzero{} to \GripDevBfit{} for B1 and \GripDevLzero{} to \GripDevLfit{} for L1, the same size as re-run noise. The failure scene (\st{test-h2b-026} s303) stopped in 2 of 3 calibrated runs. \textbf{Rejected.} The remaining cause of departures is not yet settled; the fallback is still the common path.
+
+\section{Reconciliation with the design document}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}P{2.9cm} L L@{}}
+\toprule
+Category & Design document (v1\_submit) & What happened and why \\
+\midrule
+Kept & Per-family criteria, scene-level sign test, labels fixed in advance, 120 scenes $\times$ 3 seeds, adoption rules & Run as written. Decision \st{keep\_b1}. \\
+Criterion change & L2 proceeds only if Hypothesis C holds & Dropped at M0; run only as a comparison, not in the decision. \\
+Criterion change & Planar-adapter tilt limit 2° & Relaxed to 10° in the runner because of ramp slopes and pitch under hard braking. \\
+Assumption wrong & Hypothesis A: constant-velocity error p95 (1\,s) $\leq$ 0.5\,m & Held on highD for H1 (0.36\,m); failed on exiD for H2a (1.09\,m) and H2b (0.73\,m), where cars change lanes and speed. As pre-registered, the H2 check enlarged other cars by the measured error. \\
+Code $\neq$ document & M0 rule: use the larger of real-data and CARLA dev error & The M0 record also required enlarging H1 because of CARLA dev H1 error (p95 up to 1.81\,m), but the runner read only the real-data result, so H1 was tested without enlargement. Impact not measured. \\
+Assumption wrong & Hypothesis D: 50\,ms including CARLA I/O (M0 dev p99 46.1\,ms) & L1 p99 69.3\,ms on test H1; the dev headroom did not carry over to the unseen map. \\
+Assumption wrong & L1's dev advantage holds on test (dev H1 contacts B1 2, L1 0) & Test H1: 3 wins, 2 losses; too few differing scenes. \\
+Assumption wrong & Vehicle model (Stage 1, calibrated separately) is enough in closed loop & Under combined braking and steering the car had more grip (Section 5); calibrating it changed results only within noise. \\
+Spec defect & Zero road departures; on \st{INFEASIBLE}, full brake with zero steering rate & All \NDep{} departures followed this fallback, and B1 itself departed in 29 H1 runs. Under this specification no controller can easily reach zero departures; the fallback should have been lane-following braking. \\
+Implementation defect & Replay the labeller's path in CARLA & Open-loop replay failed; replaced with bounded feedback tracking, after which replay verification was 100\%. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{Limits, next steps, reproduction}
+\pp{Scope of the claim.} Only a relative comparison with B1 in scripted, non-reactive traffic. We do not generalise to real traffic.
+
+\pp{Next steps.} (1) Replace the fallback with lane-following braking and compare B1 and L1 again. (2) Keep a speed margin so L1 can still prove a stop while swerving. (3) Cut L1's +6.2\,ms base cycle cost.
+
+\pp{Reproduction.} On a clean checkout, \st{bash reproduce.sh} rebuilds the decision tables (Sections 1--2), the report numbers, figures and GIFs from the locked logs. \st{bash reproduce.sh --carla} also re-records the clip scenes in CARLA (GPU needed). See the repository README.
+
+\end{document}

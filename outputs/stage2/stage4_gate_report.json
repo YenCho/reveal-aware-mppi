@@ -1,0 +1,381 @@
+{
+  "baseline": "b1",
+  "candidate": "l1",
+  "seeds": [
+    101,
+    202,
+    303
+  ],
+  "families": {
+    "H1": {
+      "family": "H1",
+      "n_verified_avoidable_scenes": 37,
+      "n_unresolved_scenes": 3,
+      "contact_sign_test": {
+        "wins": 3,
+        "losses": 2,
+        "ties": 32,
+        "differing": 5,
+        "p_value_one_sided": 0.5,
+        "alpha": 0.05,
+        "passed": false
+      },
+      "contact_runs_baseline": 5,
+      "contact_runs_candidate": 5,
+      "contact_gate_passed": false,
+      "contact_verdict": "not_shown",
+      "road_departures_baseline": 29,
+      "road_departures_candidate": 17,
+      "road_departure_gate_passed": false,
+      "completion_wins_candidate": 6,
+      "completion_wins_baseline": 19,
+      "completion_ties": 15,
+      "exit_taken_runs_baseline": null,
+      "exit_taken_runs_candidate": null,
+      "completion_gate_passed": false,
+      "latency_p99_ms_candidate": 69.28763999999978,
+      "deadline_miss_rate_candidate": 0.01686775213775331,
+      "status_on_every_call_candidate": true,
+      "infeasible_cycles_baseline": 1964,
+      "infeasible_cycles_candidate": 1623,
+      "latency_gate_passed": false,
+      "unresolved_contact_speeds_mps": {
+        "b1": [],
+        "l1": []
+      },
+      "all_gates_passed": false
+    },
+    "H2a": {
+      "family": "H2a",
+      "n_verified_avoidable_scenes": 13,
+      "n_unresolved_scenes": 27,
+      "contact_sign_test": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 13,
+        "differing": 0,
+        "p_value_one_sided": 1.0,
+        "alpha": 0.05,
+        "passed": false
+      },
+      "contact_runs_baseline": 3,
+      "contact_runs_candidate": 3,
+      "contact_gate_passed": true,
+      "contact_verdict": "passed",
+      "road_departures_baseline": 43,
+      "road_departures_candidate": 43,
+      "road_departure_gate_passed": false,
+      "completion_wins_candidate": 0,
+      "completion_wins_baseline": 0,
+      "completion_ties": 40,
+      "exit_taken_runs_baseline": null,
+      "exit_taken_runs_candidate": null,
+      "completion_gate_passed": true,
+      "latency_p99_ms_candidate": 42.4346,
+      "deadline_miss_rate_candidate": 0.0,
+      "status_on_every_call_candidate": true,
+      "infeasible_cycles_baseline": 4140,
+      "infeasible_cycles_candidate": 3843,
+      "latency_gate_passed": true,
+      "unresolved_contact_speeds_mps": {
+        "b1": [
+          2.1865377150399503,
+          2.1865377150399503,
+          2.1865377150399503,
+          3.30053414683782,
+          3.30053414683782,
+          3.30053414683782,
+          2.494272376161592,
+          2.494621899214454,
+          2.494621899214454,
+          2.5551818122029,
+          3.482935516356771,
+          2.201429953139118
+        ],
+        "l1": [
+          2.7396009486016597,
+          2.1865377150399503,
+          2.1865377150399503,
+          3.30053414683782,
+          3.30053414683782,
+          3.2966189906104555,
+          2.494621899214454,
+          2.494621899214454,
+          2.494621899214454,
+          2.5551818122029,
+          2.201429953139118,
+          2.5551818122029
+        ]
+      },
+      "all_gates_passed": false
+    },
+    "H2b": {
+      "family": "H2b",
+      "n_verified_avoidable_scenes": 28,
+      "n_unresolved_scenes": 12,
+      "contact_sign_test": {
+        "wins": 0,
+        "losses": 0,
+        "ties": 28,
+        "differing": 0,
+        "p_value_one_sided": 1.0,
+        "alpha": 0.05,
+        "passed": false
+      },
+      "contact_runs_baseline": 0,
+      "contact_runs_candidate": 0,
+      "contact_gate_passed": true,
+      "contact_verdict": "passed",
+      "road_departures_baseline": 5,
+      "road_departures_candidate": 9,
+      "road_departure_gate_passed": false,
+      "completion_wins_candidate": 2,
+      "completion_wins_baseline": 2,
+      "completion_ties": 36,
+      "exit_taken_runs_baseline": 0,
+      "exit_taken_runs_candidate": 0,
+      "completion_gate_passed": true,
+      "latency_p99_ms_candidate": 43.8875,
+      "deadline_miss_rate_candidate": 0.0021436227224008574,
+      "status_on_every_call_candidate": true,
+      "infeasible_cycles_baseline": 1730,
+      "infeasible_cycles_candidate": 2117,
+      "latency_gate_passed": true,
+      "unresolved_contact_speeds_mps": {
+        "b1": [
+          1.3272458891689831,
+          2.2139782415433125,
+          2.1863433555160094,
+          2.1863433555160094,
+          0.549593224715682,
+          0.5493644908371329,
+          0.5493644908371329,
+          0.9979907487296042,
+          0.9979907487296042,
+          0.9979907487296042,
+          2.6678618992357523,
+          2.6676331377919174,
+          2.6676331377919174
+        ],
+        "l1": [
+          2.1863433555160094,
+          2.0670273506834693,
+          2.1863433555160094,
+          0.5493644908371329,
+          0.5493644908371329,
+          0.5493644908371329,
+          0.9979907487296042,
+          1.7005414763775397,
+          0.9979907487296042,
+          1.7992608561661154,
+          1.7992608561661154,
+          2.6676331377919174
+        ]
+      },
+      "all_gates_passed": false
+    }
+  },
+  "newly_failing_runs": [
+    {
+      "id": "test-h1-011:101",
+      "scene_id": "test-h1-011",
+      "family": "H1",
+      "seed": 101,
+      "contact": true,
+      "road_departure": false,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-011:202",
+      "scene_id": "test-h1-011",
+      "family": "H1",
+      "seed": 202,
+      "contact": true,
+      "road_departure": false,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-011:303",
+      "scene_id": "test-h1-011",
+      "family": "H1",
+      "seed": 303,
+      "contact": true,
+      "road_departure": false,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-017:303",
+      "scene_id": "test-h1-017",
+      "family": "H1",
+      "seed": 303,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-020:303",
+      "scene_id": "test-h1-020",
+      "family": "H1",
+      "seed": 303,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-024:101",
+      "scene_id": "test-h1-024",
+      "family": "H1",
+      "seed": 101,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-025:101",
+      "scene_id": "test-h1-025",
+      "family": "H1",
+      "seed": 101,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-029:101",
+      "scene_id": "test-h1-029",
+      "family": "H1",
+      "seed": 101,
+      "contact": true,
+      "road_departure": false,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-031:202",
+      "scene_id": "test-h1-031",
+      "family": "H1",
+      "seed": 202,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-032:101",
+      "scene_id": "test-h1-032",
+      "family": "H1",
+      "seed": 101,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-034:101",
+      "scene_id": "test-h1-034",
+      "family": "H1",
+      "seed": 101,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-035:202",
+      "scene_id": "test-h1-035",
+      "family": "H1",
+      "seed": 202,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h1-036:303",
+      "scene_id": "test-h1-036",
+      "family": "H1",
+      "seed": 303,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h2a-026:202",
+      "scene_id": "test-h2a-026",
+      "family": "H2a",
+      "seed": 202,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h2b-011:303",
+      "scene_id": "test-h2b-011",
+      "family": "H2b",
+      "seed": 303,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h2b-015:101",
+      "scene_id": "test-h2b-015",
+      "family": "H2b",
+      "seed": 101,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h2b-024:101",
+      "scene_id": "test-h2b-024",
+      "family": "H2b",
+      "seed": 101,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h2b-026:101",
+      "scene_id": "test-h2b-026",
+      "family": "H2b",
+      "seed": 101,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h2b-026:303",
+      "scene_id": "test-h2b-026",
+      "family": "H2b",
+      "seed": 303,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h2b-029:101",
+      "scene_id": "test-h2b-029",
+      "family": "H2b",
+      "seed": 101,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h2b-031:202",
+      "scene_id": "test-h2b-031",
+      "family": "H2b",
+      "seed": 202,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    },
+    {
+      "id": "test-h2b-039:303",
+      "scene_id": "test-h2b-039",
+      "family": "H2b",
+      "seed": 303,
+      "contact": false,
+      "road_departure": true,
+      "reviewed": false
+    }
+  ],
+  "all_new_failures_reviewed": false,
+  "adopt_candidate": false,
+  "decision": "keep_b1"
+}

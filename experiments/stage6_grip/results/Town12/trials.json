@@ -1,0 +1,542 @@
+[
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 1.5,
+  "steer": -0.0156,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_000.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 1.5,
+  "steer": 0.0156,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_001.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 1.5,
+  "steer": -0.0156,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_002.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 1.5,
+  "steer": 0.0156,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_003.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 1.5,
+  "steer": -0.0156,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_004.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 1.5,
+  "steer": 0.0156,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_005.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 3.0,
+  "steer": -0.0312,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_006.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 3.0,
+  "steer": 0.0312,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_007.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 3.0,
+  "steer": -0.0312,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_008.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 3.0,
+  "steer": 0.0312,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_009.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 3.0,
+  "steer": -0.0312,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_010.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 3.0,
+  "steer": 0.0312,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_011.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 4.5,
+  "steer": -0.0468,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_012.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 4.5,
+  "steer": 0.0468,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_013.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 4.5,
+  "steer": -0.0468,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_014.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 4.5,
+  "steer": 0.0468,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_015.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 4.5,
+  "steer": -0.0468,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_016.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 15,
+  "ay_target": 4.5,
+  "steer": 0.0468,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_017.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 1.5,
+  "steer": -0.0088,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_018.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 1.5,
+  "steer": 0.0088,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_019.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 1.5,
+  "steer": -0.0088,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_020.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 1.5,
+  "steer": 0.0088,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_021.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 1.5,
+  "steer": -0.0088,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_022.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 1.5,
+  "steer": 0.0088,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_023.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 3.0,
+  "steer": -0.0176,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_024.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 3.0,
+  "steer": 0.0176,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_025.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 3.0,
+  "steer": -0.0176,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_026.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 3.0,
+  "steer": 0.0176,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_027.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 3.0,
+  "steer": -0.0176,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_028.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 3.0,
+  "steer": 0.0176,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_029.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 4.5,
+  "steer": -0.0263,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_030.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 4.5,
+  "steer": 0.0263,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_031.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 4.5,
+  "steer": -0.0263,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_032.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 4.5,
+  "steer": 0.0263,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_033.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 4.5,
+  "steer": -0.0263,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_034.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 20,
+  "ay_target": 4.5,
+  "steer": 0.0263,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_035.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 1.5,
+  "steer": -0.0056,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_036.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 1.5,
+  "steer": 0.0056,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_037.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 1.5,
+  "steer": -0.0056,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_038.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 1.5,
+  "steer": 0.0056,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_039.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 1.5,
+  "steer": -0.0056,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_040.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 1.5,
+  "steer": 0.0056,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_041.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 3.0,
+  "steer": -0.0112,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_042.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 3.0,
+  "steer": 0.0112,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_043.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 3.0,
+  "steer": -0.0112,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_044.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 3.0,
+  "steer": 0.0112,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_045.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 3.0,
+  "steer": -0.0112,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_046.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 3.0,
+  "steer": 0.0112,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_047.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 4.5,
+  "steer": -0.0169,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_048.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 4.5,
+  "steer": 0.0169,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_049.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 4.5,
+  "steer": -0.0169,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_050.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 4.5,
+  "steer": 0.0169,
+  "brake": 0.5,
+  "dur": 3.5,
+  "csv": "trial_051.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 4.5,
+  "steer": -0.0169,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_052.csv",
+  "abort": "limit: lateral offset"
+ },
+ {
+  "kind": "turn_brake",
+  "v0": 25,
+  "ay_target": 4.5,
+  "steer": 0.0169,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_053.csv",
+  "abort": "limit: lateral offset"
+ }
+]

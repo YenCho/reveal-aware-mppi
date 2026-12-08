@@ -1,0 +1,10 @@
+{
+  "blueprint": "vehicle.tesla.model3",
+  "footprint_m": {"length_m": 4.850217018276453, "width_m": 2.163450002670288},
+  "footprint_readback_tolerance_m": 0.0001,
+  "front_max_steer_rad": 1.2217303432379762,
+  "braking_response": {"delay_s": 0.15, "deceleration_m_s2": 5.0},
+  "alternative_braking_profiles": {
+    "guard": {"delay_s": 0.20, "deceleration_m_s2": 4.0}
+  }
+}

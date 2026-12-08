@@ -1,0 +1,15 @@
+{
+  "split": "dev",
+  "shared_args": ["--network", "graph", "--traffic", "0", "--scene-seed", "7",
+                  "--steps", "600", "--hazard-time", "0.45", "--no-lane-markings"],
+  "scenes": [
+    {"id": "h1-open", "args": ["--scenario", "sudden", "--highway", "B", "--initial-speed", "25",
+      "--target-speed", "25", "--hazard-distance", "60", "--require-route-return"]},
+    {"id": "h1-blocked", "args": ["--scenario", "sudden", "--highway", "B", "--initial-speed", "25",
+      "--target-speed", "25", "--hazard-distance", "72", "--blocked-sides", "both", "--require-route-return"]},
+    {"id": "h2-merge", "args": ["--scenario", "merge", "--interchange", "A_to_B", "--junction-hazard",
+      "--initial-speed", "14", "--target-speed", "14"]},
+    {"id": "h2-diverge", "args": ["--scenario", "diverge", "--interchange", "A_to_B", "--junction-hazard",
+      "--initial-speed", "16", "--target-speed", "16"]}
+  ]
+}

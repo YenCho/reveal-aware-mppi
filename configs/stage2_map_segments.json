@@ -1,0 +1,1995 @@
+{
+  "Town12": {
+    "town": "Town12",
+    "H1": [
+      {
+        "road_id": 218,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 3.0,
+        "s_max": 340.01,
+        "section_len": 490.0,
+        "allowed_road_ids": [
+          218,
+          11359,
+          388,
+          14465,
+          390,
+          2363,
+          391,
+          17961,
+          392
+        ]
+      },
+      {
+        "road_id": 218,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 150.0,
+        "s_max": 487.01,
+        "section_len": 490.0,
+        "allowed_road_ids": [
+          218,
+          14211,
+          738,
+          2920,
+          855,
+          19857,
+          1156
+        ]
+      },
+      {
+        "road_id": 335,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 241.64,
+        "section_len": 391.6,
+        "allowed_road_ids": [
+          335,
+          13738,
+          72,
+          3126,
+          411,
+          6529,
+          638,
+          18196,
+          1157
+        ]
+      },
+      {
+        "road_id": 388,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 180.9,
+        "s_max": 1003.43,
+        "section_len": 975.5,
+        "allowed_road_ids": [
+          388,
+          14465,
+          390,
+          2363,
+          391,
+          17961,
+          392,
+          17594,
+          1127
+        ]
+      },
+      {
+        "road_id": 388,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 327.9,
+        "s_max": 1150.43,
+        "section_len": 975.5,
+        "allowed_road_ids": [
+          388,
+          11360,
+          218,
+          14211,
+          738,
+          2920,
+          855,
+          19857,
+          1156
+        ]
+      },
+      {
+        "road_id": 392,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 3.0,
+        "s_max": 774.81,
+        "section_len": 924.8,
+        "allowed_road_ids": [
+          392,
+          17594,
+          1127,
+          8284,
+          927,
+          16150,
+          1103,
+          924
+        ]
+      },
+      {
+        "road_id": 392,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 150.0,
+        "s_max": 921.81,
+        "section_len": 924.8,
+        "allowed_road_ids": [
+          392,
+          17962,
+          391,
+          2364,
+          390,
+          14464,
+          388,
+          11360,
+          218
+        ]
+      },
+      {
+        "road_id": 411,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 288.1,
+        "section_len": 438.1,
+        "allowed_road_ids": [
+          411,
+          6529,
+          638,
+          18196,
+          1157,
+          20164,
+          474,
+          6693,
+          713
+        ]
+      },
+      {
+        "road_id": 625,
+        "middle_lane_id": 3,
+        "lane_ids": [
+          2,
+          3,
+          4
+        ],
+        "s_min": 150.0,
+        "s_max": 170.9,
+        "section_len": 173.9,
+        "allowed_road_ids": [
+          625,
+          20031,
+          794,
+          19748,
+          796,
+          18279,
+          797,
+          13896,
+          798
+        ]
+      },
+      {
+        "road_id": 713,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 983.39,
+        "section_len": 1133.4,
+        "allowed_road_ids": [
+          713,
+          9889,
+          53,
+          9896,
+          820,
+          20145,
+          863,
+          14488,
+          837
+        ]
+      },
+      {
+        "road_id": 738,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 3.0,
+        "s_max": 1138.5,
+        "section_len": 1288.5,
+        "allowed_road_ids": [
+          738,
+          14212,
+          218,
+          11359,
+          388,
+          14465,
+          390,
+          2363,
+          391
+        ]
+      },
+      {
+        "road_id": 738,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 150.0,
+        "s_max": 1285.5,
+        "section_len": 1288.5,
+        "allowed_road_ids": [
+          738,
+          2920,
+          855,
+          19857,
+          1156
+        ]
+      },
+      {
+        "road_id": 794,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 175.78,
+        "s_max": 966.08,
+        "section_len": 943.3,
+        "allowed_road_ids": [
+          794,
+          19748,
+          796,
+          18279,
+          797,
+          13896,
+          798,
+          18184,
+          799
+        ]
+      },
+      {
+        "road_id": 797,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 211.0,
+        "section_len": 361.0,
+        "allowed_road_ids": [
+          797,
+          13896,
+          798,
+          18184,
+          799,
+          20062,
+          800,
+          2916,
+          738
+        ]
+      },
+      {
+        "road_id": 820,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 1060.87,
+        "section_len": 1210.9,
+        "allowed_road_ids": [
+          820,
+          20145,
+          863,
+          14488,
+          837,
+          19541,
+          625,
+          20031,
+          794
+        ]
+      },
+      {
+        "road_id": 837,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 250.45,
+        "s_max": 947.9,
+        "section_len": 850.5,
+        "allowed_road_ids": [
+          837,
+          19541,
+          625,
+          20031,
+          794,
+          19748,
+          796,
+          18279,
+          797
+        ]
+      },
+      {
+        "road_id": 925,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 156.68,
+        "section_len": 306.7,
+        "allowed_road_ids": [
+          925,
+          17912,
+          926,
+          335,
+          13738,
+          72,
+          3126,
+          411
+        ]
+      },
+      {
+        "road_id": 926,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 184.62,
+        "section_len": 334.6,
+        "allowed_road_ids": [
+          926,
+          335,
+          13738,
+          72,
+          3126,
+          411,
+          6529,
+          638
+        ]
+      },
+      {
+        "road_id": 927,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 180.9,
+        "s_max": 564.42,
+        "section_len": 536.5,
+        "allowed_road_ids": [
+          927,
+          16150,
+          1103,
+          924,
+          20213,
+          925,
+          17912,
+          926
+        ]
+      },
+      {
+        "road_id": 927,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 327.9,
+        "s_max": 711.42,
+        "section_len": 536.5,
+        "allowed_road_ids": [
+          927,
+          8285,
+          1127,
+          17593,
+          392,
+          17962,
+          391,
+          2364,
+          390
+        ]
+      },
+      {
+        "road_id": 1127,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 3.0,
+        "s_max": 382.48,
+        "section_len": 532.5,
+        "allowed_road_ids": [
+          1127,
+          8284,
+          927,
+          16150,
+          1103,
+          924,
+          20213,
+          925
+        ]
+      },
+      {
+        "road_id": 1127,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 150.0,
+        "s_max": 529.48,
+        "section_len": 532.5,
+        "allowed_road_ids": [
+          1127,
+          17593,
+          392,
+          17962,
+          391,
+          2364,
+          390,
+          14464,
+          388
+        ]
+      },
+      {
+        "road_id": 1157,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 1727.67,
+        "section_len": 1877.7,
+        "allowed_road_ids": [
+          1157,
+          20164,
+          474,
+          6693,
+          713,
+          9889,
+          53,
+          9896,
+          820
+        ]
+      }
+    ],
+    "H2a": [
+      {
+        "junction_id": 6082,
+        "road_id": 1123,
+        "lane_id": 2,
+        "s_min": 30.0,
+        "s_max": 85.0,
+        "section_len": 178.0,
+        "driving_lanes": 4,
+        "target_road_id": 710,
+        "allowed_road_ids": [
+          1123,
+          503,
+          6083,
+          710
+        ]
+      },
+      {
+        "junction_id": 8272,
+        "road_id": 224,
+        "lane_id": -2,
+        "s_min": 88.89,
+        "s_max": 143.89,
+        "section_len": 173.9,
+        "driving_lanes": 4,
+        "target_road_id": 927,
+        "allowed_road_ids": [
+          224,
+          8273,
+          927
+        ]
+      },
+      {
+        "junction_id": 11355,
+        "road_id": 709,
+        "lane_id": 2,
+        "s_min": 30.0,
+        "s_max": 85.0,
+        "section_len": 156.0,
+        "driving_lanes": 4,
+        "target_road_id": 388,
+        "allowed_road_ids": [
+          709,
+          11365,
+          388
+        ]
+      },
+      {
+        "junction_id": 12353,
+        "road_id": 466,
+        "lane_id": -1,
+        "s_min": 67.81,
+        "s_max": 122.81,
+        "section_len": 152.8,
+        "driving_lanes": 4,
+        "target_road_id": 217,
+        "allowed_road_ids": [
+          466,
+          20134,
+          613,
+          12357,
+          217
+        ]
+      },
+      {
+        "junction_id": 14207,
+        "road_id": 578,
+        "lane_id": -2,
+        "s_min": 57.92,
+        "s_max": 112.92,
+        "section_len": 142.9,
+        "driving_lanes": 4,
+        "target_road_id": 738,
+        "allowed_road_ids": [
+          578,
+          14213,
+          738
+        ]
+      },
+      {
+        "junction_id": 16762,
+        "road_id": 318,
+        "lane_id": -2,
+        "s_min": 77.22,
+        "s_max": 132.22,
+        "section_len": 162.2,
+        "driving_lanes": 4,
+        "target_road_id": 215,
+        "allowed_road_ids": [
+          318,
+          1118,
+          16767,
+          215
+        ]
+      },
+      {
+        "junction_id": 17581,
+        "road_id": 756,
+        "lane_id": 2,
+        "s_min": 30.0,
+        "s_max": 85.0,
+        "section_len": 160.4,
+        "driving_lanes": 4,
+        "target_road_id": 392,
+        "allowed_road_ids": [
+          756,
+          17586,
+          392
+        ]
+      },
+      {
+        "junction_id": 17997,
+        "road_id": 104,
+        "lane_id": 2,
+        "s_min": 30.0,
+        "s_max": 85.0,
+        "section_len": 157.0,
+        "driving_lanes": 4,
+        "target_road_id": 981,
+        "allowed_road_ids": [
+          104,
+          1169,
+          18002,
+          981
+        ]
+      },
+      {
+        "junction_id": 18705,
+        "road_id": 581,
+        "lane_id": -2,
+        "s_min": 69.57,
+        "s_max": 124.57,
+        "section_len": 154.6,
+        "driving_lanes": 4,
+        "target_road_id": 898,
+        "allowed_road_ids": [
+          581,
+          316,
+          18706,
+          898
+        ]
+      }
+    ],
+    "H2b": [
+      {
+        "junction_id": 2359,
+        "road_id": 390,
+        "lane_id": -3,
+        "s_min": 19.69,
+        "s_max": 74.69,
+        "section_len": 119.7,
+        "driving_lanes": 3,
+        "target_road_id": 639,
+        "abandon_mainline_road_id": 391,
+        "allowed_road_ids": [
+          390,
+          2368,
+          639,
+          20221,
+          670
+        ]
+      },
+      {
+        "junction_id": 3125,
+        "road_id": 72,
+        "lane_id": -5,
+        "s_min": 205.95,
+        "s_max": 260.95,
+        "section_len": 306.0,
+        "driving_lanes": 4,
+        "target_road_id": 499,
+        "abandon_mainline_road_id": 411,
+        "allowed_road_ids": [
+          72,
+          3129,
+          499
+        ]
+      },
+      {
+        "junction_id": 6689,
+        "road_id": 474,
+        "lane_id": 5,
+        "s_min": 45.0,
+        "s_max": 100.0,
+        "section_len": 303.8,
+        "driving_lanes": 4,
+        "target_road_id": 17,
+        "abandon_mainline_road_id": 713,
+        "allowed_road_ids": [
+          474,
+          6690,
+          17
+        ]
+      },
+      {
+        "junction_id": 9892,
+        "road_id": 53,
+        "lane_id": -5,
+        "s_min": 303.04,
+        "s_max": 358.04,
+        "section_len": 403.0,
+        "driving_lanes": 4,
+        "target_road_id": 373,
+        "abandon_mainline_road_id": 820,
+        "allowed_road_ids": [
+          53,
+          9893,
+          373
+        ]
+      },
+      {
+        "junction_id": 14207,
+        "road_id": 738,
+        "lane_id": -4,
+        "s_min": 1368.02,
+        "s_max": 1423.02,
+        "section_len": 179.5,
+        "driving_lanes": 4,
+        "target_road_id": 1124,
+        "abandon_mainline_road_id": 218,
+        "allowed_road_ids": [
+          738,
+          14217,
+          1124
+        ]
+      },
+      {
+        "junction_id": 17581,
+        "road_id": 392,
+        "lane_id": -4,
+        "s_min": 1002.86,
+        "s_max": 1057.86,
+        "section_len": 178.1,
+        "driving_lanes": 4,
+        "target_road_id": 318,
+        "abandon_mainline_road_id": 1127,
+        "allowed_road_ids": [
+          392,
+          17582,
+          318
+        ]
+      },
+      {
+        "junction_id": 17904,
+        "road_id": 925,
+        "lane_id": -4,
+        "s_min": 206.68,
+        "s_max": 261.68,
+        "section_len": 306.7,
+        "driving_lanes": 3,
+        "target_road_id": 644,
+        "abandon_mainline_road_id": 926,
+        "allowed_road_ids": [
+          925,
+          17905,
+          644,
+          57,
+          7197,
+          58,
+          12246,
+          59
+        ]
+      },
+      {
+        "junction_id": 18180,
+        "road_id": 798,
+        "lane_id": -4,
+        "s_min": 3.0,
+        "s_max": 53.69,
+        "section_len": 98.7,
+        "driving_lanes": 3,
+        "target_road_id": 174,
+        "abandon_mainline_road_id": 799,
+        "allowed_road_ids": [
+          798,
+          18181,
+          174
+        ]
+      },
+      {
+        "junction_id": 18192,
+        "road_id": 638,
+        "lane_id": -5,
+        "s_min": 226.12,
+        "s_max": 281.12,
+        "section_len": 326.1,
+        "driving_lanes": 4,
+        "target_road_id": 708,
+        "abandon_mainline_road_id": 1157,
+        "allowed_road_ids": [
+          638,
+          18193,
+          708
+        ]
+      },
+      {
+        "junction_id": 19540,
+        "road_id": 837,
+        "lane_id": -5,
+        "s_min": 1232.26,
+        "s_max": 1287.26,
+        "section_len": 234.4,
+        "driving_lanes": 4,
+        "target_road_id": 1137,
+        "abandon_mainline_road_id": 625,
+        "allowed_road_ids": [
+          837,
+          19544,
+          1137
+        ]
+      },
+      {
+        "junction_id": 19744,
+        "road_id": 794,
+        "lane_id": -4,
+        "s_min": 1016.08,
+        "s_max": 1071.08,
+        "section_len": 943.3,
+        "driving_lanes": 3,
+        "target_road_id": 580,
+        "abandon_mainline_road_id": 796,
+        "allowed_road_ids": [
+          794,
+          19745,
+          580
+        ]
+      },
+      {
+        "junction_id": 20141,
+        "road_id": 820,
+        "lane_id": -5,
+        "s_min": 1298.71,
+        "s_max": 1353.71,
+        "section_len": 187.8,
+        "driving_lanes": 4,
+        "target_road_id": 616,
+        "abandon_mainline_road_id": 863,
+        "allowed_road_ids": [
+          820,
+          20142,
+          616
+        ]
+      },
+      {
+        "junction_id": 20208,
+        "road_id": 924,
+        "lane_id": -4,
+        "s_min": 3.0,
+        "s_max": 44.84,
+        "section_len": 89.8,
+        "driving_lanes": 3,
+        "target_road_id": 621,
+        "abandon_mainline_road_id": 925,
+        "allowed_road_ids": [
+          924,
+          20213,
+          925,
+          17912,
+          926,
+          335,
+          13738,
+          72
+        ]
+      }
+    ]
+  },
+  "Town13": {
+    "town": "Town13",
+    "H1": [
+      {
+        "road_id": 186,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 3.0,
+        "s_max": 467.9,
+        "section_len": 617.9,
+        "allowed_road_ids": [
+          186,
+          4516,
+          323,
+          7714,
+          510,
+          9591,
+          1036,
+          15702,
+          1216
+        ]
+      },
+      {
+        "road_id": 186,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 150.0,
+        "s_max": 614.9,
+        "section_len": 617.9,
+        "allowed_road_ids": [
+          186,
+          16771,
+          1383,
+          714
+        ]
+      },
+      {
+        "road_id": 228,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 1193.35,
+        "section_len": 1343.4,
+        "allowed_road_ids": [
+          228,
+          855,
+          3491,
+          856,
+          19845,
+          634,
+          19694,
+          1349
+        ]
+      },
+      {
+        "road_id": 251,
+        "middle_lane_id": 3,
+        "lane_ids": [
+          2,
+          3,
+          4
+        ],
+        "s_min": 150.0,
+        "s_max": 411.72,
+        "section_len": 414.7,
+        "allowed_road_ids": [
+          251,
+          16768,
+          186,
+          4516,
+          323,
+          7714,
+          510,
+          9591,
+          1036
+        ]
+      },
+      {
+        "road_id": 323,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 3.0,
+        "s_max": 390.95,
+        "section_len": 540.9,
+        "allowed_road_ids": [
+          323,
+          4515,
+          186,
+          16771,
+          1383,
+          714
+        ]
+      },
+      {
+        "road_id": 323,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 150.0,
+        "s_max": 537.95,
+        "section_len": 540.9,
+        "allowed_road_ids": [
+          323,
+          7714,
+          510,
+          9591,
+          1036,
+          15702,
+          1216,
+          1393
+        ]
+      },
+      {
+        "road_id": 510,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 180.9,
+        "s_max": 2134.46,
+        "section_len": 2106.6,
+        "allowed_road_ids": [
+          510,
+          9591,
+          1036,
+          15702,
+          1216,
+          1393,
+          19521,
+          1023
+        ]
+      },
+      {
+        "road_id": 510,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 327.9,
+        "s_max": 2281.46,
+        "section_len": 2106.6,
+        "allowed_road_ids": [
+          510,
+          7715,
+          323,
+          4515,
+          186,
+          16771,
+          1383,
+          714
+        ]
+      },
+      {
+        "road_id": 576,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 1380.82,
+        "section_len": 1530.8,
+        "allowed_road_ids": [
+          576,
+          1622,
+          577,
+          251,
+          16768,
+          186,
+          4516,
+          323
+        ]
+      },
+      {
+        "road_id": 634,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 32.59,
+        "section_len": 182.6,
+        "allowed_road_ids": [
+          634,
+          19694,
+          1349,
+          18203,
+          1351,
+          3033,
+          1352,
+          1405
+        ]
+      },
+      {
+        "road_id": 714,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 950.99,
+        "section_len": 1101.0,
+        "allowed_road_ids": [
+          714
+        ]
+      },
+      {
+        "road_id": 828,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 733.86,
+        "section_len": 883.9,
+        "allowed_road_ids": [
+          828,
+          19408,
+          829,
+          16127,
+          830,
+          1409,
+          19838,
+          1410
+        ]
+      },
+      {
+        "road_id": 830,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 1210.49,
+        "section_len": 1360.5,
+        "allowed_road_ids": [
+          830,
+          1409,
+          19838,
+          1410,
+          19897,
+          1411,
+          576
+        ]
+      },
+      {
+        "road_id": 855,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 752.09,
+        "section_len": 902.1,
+        "allowed_road_ids": [
+          855,
+          3491,
+          856,
+          19845,
+          634,
+          19694,
+          1349,
+          18203,
+          1351
+        ]
+      },
+      {
+        "road_id": 856,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 373.43,
+        "section_len": 523.4,
+        "allowed_road_ids": [
+          856,
+          19845,
+          634,
+          19694,
+          1349,
+          18203,
+          1351,
+          3033,
+          1352
+        ]
+      },
+      {
+        "road_id": 945,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 1315.73,
+        "section_len": 1465.7,
+        "allowed_road_ids": [
+          945,
+          18778,
+          345,
+          10069,
+          946,
+          18171,
+          241,
+          14448,
+          228
+        ]
+      },
+      {
+        "road_id": 946,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 2407.15,
+        "section_len": 2557.2,
+        "allowed_road_ids": [
+          946,
+          18171,
+          241,
+          14448,
+          228,
+          855,
+          3491,
+          856
+        ]
+      },
+      {
+        "road_id": 1023,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 728.62,
+        "section_len": 878.6,
+        "allowed_road_ids": [
+          1023,
+          945,
+          18778,
+          345,
+          10069,
+          946,
+          18171,
+          241
+        ]
+      },
+      {
+        "road_id": 1036,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 3.0,
+        "s_max": 387.3,
+        "section_len": 537.3,
+        "allowed_road_ids": [
+          1036,
+          15702,
+          1216,
+          1393,
+          19521,
+          1023,
+          945
+        ]
+      },
+      {
+        "road_id": 1036,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 150.0,
+        "s_max": 534.3,
+        "section_len": 537.3,
+        "allowed_road_ids": [
+          1036,
+          9590,
+          510,
+          7715,
+          323,
+          4515,
+          186,
+          16771,
+          1383
+        ]
+      },
+      {
+        "road_id": 1216,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 180.9,
+        "s_max": 1817.62,
+        "section_len": 1789.7,
+        "allowed_road_ids": [
+          1216,
+          1393,
+          19521,
+          1023,
+          945,
+          18778,
+          345
+        ]
+      },
+      {
+        "road_id": 1216,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 327.9,
+        "s_max": 1964.62,
+        "section_len": 1789.7,
+        "allowed_road_ids": [
+          1216,
+          15703,
+          1036,
+          9590,
+          510,
+          7715,
+          323,
+          4515,
+          186
+        ]
+      },
+      {
+        "road_id": 1349,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 179.84,
+        "s_max": 190.46,
+        "section_len": 163.6,
+        "allowed_road_ids": [
+          1349,
+          18203,
+          1351,
+          3033,
+          1352,
+          1405,
+          8779,
+          1406
+        ]
+      },
+      {
+        "road_id": 1351,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 719.21,
+        "section_len": 869.2,
+        "allowed_road_ids": [
+          1351,
+          3033,
+          1352,
+          1405,
+          8779,
+          1406,
+          17224,
+          1407
+        ]
+      },
+      {
+        "road_id": 1352,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 604.82,
+        "section_len": 754.8,
+        "allowed_road_ids": [
+          1352,
+          1405,
+          8779,
+          1406,
+          17224,
+          1407,
+          15373,
+          1408
+        ]
+      },
+      {
+        "road_id": 1383,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 274.88,
+        "section_len": 424.9,
+        "allowed_road_ids": [
+          1383,
+          714
+        ]
+      },
+      {
+        "road_id": 1393,
+        "middle_lane_id": -2,
+        "lane_ids": [
+          -1,
+          -2,
+          -3
+        ],
+        "s_min": 3.0,
+        "s_max": 2880.82,
+        "section_len": 3030.8,
+        "allowed_road_ids": [
+          1393,
+          19521,
+          1023,
+          945,
+          18778,
+          345,
+          10069,
+          946
+        ]
+      },
+      {
+        "road_id": 1393,
+        "middle_lane_id": 4,
+        "lane_ids": [
+          3,
+          4,
+          5
+        ],
+        "s_min": 150.0,
+        "s_max": 3027.82,
+        "section_len": 3030.8,
+        "allowed_road_ids": [
+          1393,
+          1216,
+          15703,
+          1036,
+          9590,
+          510,
+          7715,
+          323
+        ]
+      },
+      {
+        "road_id": 1405,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 156.36,
+        "section_len": 306.4,
+        "allowed_road_ids": [
+          1405,
+          8779,
+          1406,
+          17224,
+          1407,
+          15373,
+          1408,
+          828
+        ]
+      },
+      {
+        "road_id": 1406,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 536.16,
+        "section_len": 686.2,
+        "allowed_road_ids": [
+          1406,
+          17224,
+          1407,
+          15373,
+          1408,
+          828,
+          19408,
+          829
+        ]
+      },
+      {
+        "road_id": 1408,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 772.51,
+        "section_len": 922.5,
+        "allowed_road_ids": [
+          1408,
+          828,
+          19408,
+          829,
+          16127,
+          830,
+          1409
+        ]
+      },
+      {
+        "road_id": 1409,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 1453.5,
+        "section_len": 1603.5,
+        "allowed_road_ids": [
+          1409,
+          19838,
+          1410,
+          19897,
+          1411,
+          576,
+          1622,
+          577
+        ]
+      },
+      {
+        "road_id": 1411,
+        "middle_lane_id": -3,
+        "lane_ids": [
+          -2,
+          -3,
+          -4
+        ],
+        "s_min": 3.0,
+        "s_max": 359.04,
+        "section_len": 509.0,
+        "allowed_road_ids": [
+          1411,
+          576,
+          1622,
+          577,
+          251,
+          16768,
+          186
+        ]
+      }
+    ],
+    "H2a": [
+      {
+        "junction_id": 1621,
+        "road_id": 1281,
+        "lane_id": -2,
+        "s_min": 2078.7,
+        "s_max": 2133.7,
+        "section_len": 2163.7,
+        "driving_lanes": 4,
+        "target_road_id": 577,
+        "allowed_road_ids": [
+          1281,
+          1625,
+          577,
+          251,
+          16768,
+          186,
+          4516,
+          323
+        ]
+      },
+      {
+        "junction_id": 3487,
+        "road_id": 7,
+        "lane_id": -2,
+        "s_min": 468.5,
+        "s_max": 523.5,
+        "section_len": 553.5,
+        "driving_lanes": 4,
+        "target_road_id": 856,
+        "allowed_road_ids": [
+          7,
+          3488,
+          856
+        ]
+      },
+      {
+        "junction_id": 4511,
+        "road_id": 169,
+        "lane_id": -2,
+        "s_min": 80.92,
+        "s_max": 135.92,
+        "section_len": 165.9,
+        "driving_lanes": 4,
+        "target_road_id": 186,
+        "allowed_road_ids": [
+          169,
+          1118,
+          4517,
+          186
+        ]
+      },
+      {
+        "junction_id": 7707,
+        "road_id": 915,
+        "lane_id": -2,
+        "s_min": 72.38,
+        "s_max": 127.38,
+        "section_len": 157.4,
+        "driving_lanes": 4,
+        "target_road_id": 510,
+        "allowed_road_ids": [
+          915,
+          32,
+          7708,
+          510
+        ]
+      },
+      {
+        "junction_id": 8775,
+        "road_id": 37,
+        "lane_id": -2,
+        "s_min": 32.19,
+        "s_max": 87.19,
+        "section_len": 117.2,
+        "driving_lanes": 4,
+        "target_road_id": 1406,
+        "allowed_road_ids": [
+          37,
+          8776,
+          1406,
+          17224,
+          1407,
+          15373,
+          1408,
+          828
+        ]
+      },
+      {
+        "junction_id": 9582,
+        "road_id": 959,
+        "lane_id": -2,
+        "s_min": 86.62,
+        "s_max": 141.62,
+        "section_len": 171.6,
+        "driving_lanes": 4,
+        "target_road_id": 510,
+        "allowed_road_ids": [
+          959,
+          1303,
+          9592,
+          510
+        ]
+      },
+      {
+        "junction_id": 15498,
+        "road_id": 817,
+        "lane_id": 2,
+        "s_min": 30.0,
+        "s_max": 85.0,
+        "section_len": 170.4,
+        "driving_lanes": 4,
+        "target_road_id": 427,
+        "allowed_road_ids": [
+          817,
+          459,
+          15502,
+          427
+        ]
+      },
+      {
+        "junction_id": 15692,
+        "road_id": 513,
+        "lane_id": -2,
+        "s_min": 82.39,
+        "s_max": 137.39,
+        "section_len": 167.4,
+        "driving_lanes": 4,
+        "target_road_id": 1216,
+        "allowed_road_ids": [
+          513,
+          575,
+          15693,
+          1216
+        ]
+      },
+      {
+        "junction_id": 18167,
+        "road_id": 865,
+        "lane_id": 2,
+        "s_min": 30.0,
+        "s_max": 85.0,
+        "section_len": 212.3,
+        "driving_lanes": 4,
+        "target_road_id": 241,
+        "allowed_road_ids": [
+          865,
+          18168,
+          241
+        ]
+      },
+      {
+        "junction_id": 18774,
+        "road_id": 488,
+        "lane_id": 2,
+        "s_min": 30.0,
+        "s_max": 85.0,
+        "section_len": 255.4,
+        "driving_lanes": 4,
+        "target_road_id": 345,
+        "allowed_road_ids": [
+          488,
+          18775,
+          345
+        ]
+      },
+      {
+        "junction_id": 19563,
+        "road_id": 235,
+        "lane_id": 2,
+        "s_min": 30.0,
+        "s_max": 85.0,
+        "section_len": 155.7,
+        "driving_lanes": 4,
+        "target_road_id": 1415,
+        "allowed_road_ids": [
+          235,
+          483,
+          19564,
+          1415
+        ]
+      },
+      {
+        "junction_id": 19848,
+        "road_id": 770,
+        "lane_id": 2,
+        "s_min": 30.0,
+        "s_max": 85.0,
+        "section_len": 170.1,
+        "driving_lanes": 4,
+        "target_road_id": 882,
+        "allowed_road_ids": [
+          770,
+          581,
+          19849,
+          882
+        ]
+      },
+      {
+        "junction_id": 19936,
+        "road_id": 862,
+        "lane_id": 2,
+        "s_min": 30.0,
+        "s_max": 85.0,
+        "section_len": 170.6,
+        "driving_lanes": 4,
+        "target_road_id": 1189,
+        "allowed_road_ids": [
+          862,
+          1273,
+          19940,
+          1189
+        ]
+      }
+    ],
+    "H2b": [
+      {
+        "junction_id": 3029,
+        "road_id": 1351,
+        "lane_id": -4,
+        "s_min": 769.21,
+        "s_max": 824.21,
+        "section_len": 869.2,
+        "driving_lanes": 3,
+        "target_road_id": 484,
+        "abandon_mainline_road_id": 1352,
+        "allowed_road_ids": [
+          1351,
+          3033,
+          1352,
+          1405,
+          8779,
+          1406,
+          17224,
+          1407
+        ]
+      },
+      {
+        "junction_id": 4511,
+        "road_id": 186,
+        "lane_id": -4,
+        "s_min": 696.23,
+        "s_max": 751.23,
+        "section_len": 178.3,
+        "driving_lanes": 4,
+        "target_road_id": 1119,
+        "abandon_mainline_road_id": 323,
+        "allowed_road_ids": [
+          186,
+          4520,
+          1119
+        ]
+      },
+      {
+        "junction_id": 9582,
+        "road_id": 510,
+        "lane_id": -4,
+        "s_min": 2362.36,
+        "s_max": 2417.36,
+        "section_len": 177.9,
+        "driving_lanes": 4,
+        "target_road_id": 45,
+        "abandon_mainline_road_id": 1036,
+        "allowed_road_ids": [
+          510,
+          9583,
+          45,
+          862,
+          1273,
+          19940,
+          1189
+        ]
+      },
+      {
+        "junction_id": 10065,
+        "road_id": 345,
+        "lane_id": 5,
+        "s_min": 45.0,
+        "s_max": 100.0,
+        "section_len": 313.9,
+        "driving_lanes": 4,
+        "target_road_id": 49,
+        "abandon_mainline_road_id": 946,
+        "allowed_road_ids": [
+          345,
+          10066,
+          49
+        ]
+      },
+      {
+        "junction_id": 14447,
+        "road_id": 241,
+        "lane_id": -5,
+        "s_min": 213.98,
+        "s_max": 268.98,
+        "section_len": 314.0,
+        "driving_lanes": 4,
+        "target_road_id": 827,
+        "abandon_mainline_road_id": 228,
+        "allowed_road_ids": [
+          241,
+          14451,
+          827
+        ]
+      },
+      {
+        "junction_id": 17220,
+        "road_id": 1406,
+        "lane_id": -4,
+        "s_min": 586.16,
+        "s_max": 641.16,
+        "section_len": 686.2,
+        "driving_lanes": 3,
+        "target_road_id": 1105,
+        "abandon_mainline_road_id": 1407,
+        "allowed_road_ids": [
+          1406,
+          17221,
+          1105
+        ]
+      },
+      {
+        "junction_id": 18199,
+        "road_id": 1349,
+        "lane_id": -4,
+        "s_min": 240.46,
+        "s_max": 295.46,
+        "section_len": 163.6,
+        "driving_lanes": 3,
+        "target_road_id": 1247,
+        "abandon_mainline_road_id": 1351,
+        "allowed_road_ids": [
+          1349,
+          18203,
+          1351,
+          3030,
+          484,
+          5723,
+          848,
+          37
+        ]
+      },
+      {
+        "junction_id": 19407,
+        "road_id": 828,
+        "lane_id": -4,
+        "s_min": 783.86,
+        "s_max": 838.86,
+        "section_len": 883.9,
+        "driving_lanes": 3,
+        "target_road_id": 948,
+        "abandon_mainline_road_id": 829,
+        "allowed_road_ids": [
+          828,
+          19411,
+          948
+        ]
+      },
+      {
+        "junction_id": 19834,
+        "road_id": 1409,
+        "lane_id": -4,
+        "s_min": 1503.5,
+        "s_max": 1558.5,
+        "section_len": 1603.5,
+        "driving_lanes": 3,
+        "target_road_id": 765,
+        "abandon_mainline_road_id": 1410,
+        "allowed_road_ids": [
+          1409,
+          19835,
+          765
+        ]
+      },
+      {
+        "junction_id": 19841,
+        "road_id": 856,
+        "lane_id": -5,
+        "s_min": 601.12,
+        "s_max": 656.12,
+        "section_len": 177.7,
+        "driving_lanes": 4,
+        "target_road_id": 580,
+        "abandon_mainline_road_id": 634,
+        "allowed_road_ids": [
+          856,
+          19842,
+          580
+        ]
+      }
+    ]
+  }
+}

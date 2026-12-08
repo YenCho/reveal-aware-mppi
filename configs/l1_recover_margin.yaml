@@ -1,0 +1,25 @@
+# L1 development-only settings. Tune on development scenes, then freeze.
+# The vehicle, costs, validation and proposal K come from b1_cpu.yaml.
+cost_ratio_threshold: 2.0
+valid_fraction_threshold: 0.1
+normalized_ess_threshold: 0.005
+# on_degradation widens once per low run of each measured quality signal.
+# on_degradation_without_obstacles only suppresses repeats when no obstacle is observed.
+sample_quality_reset: while_low
+cost_floor: 1.0
+# Covariance multiplier (standard deviation is multiplied by sqrt(4)).
+covariance_scale: 4.0
+widening_cycles: 3
+# Includes deterministic seeds and leaves room for stochastic exploration.
+min_mode_samples: 8
+allocation_beta: 1.0
+score_smoothing: 0.5
+# Use raw_ess for the historical comparison. Disable ess_quota_enabled for uniform quotas.
+ess_quota_metric: normalized_ess
+# --- Safeguard trial B (development only; not the locked v1 L1) ---
+dead_mode_reset_cycles: 5
+dead_mode_blend: 1.0
+# No single sample may dominate a maneuver's centre update (ESS floor of 3 samples).
+mode_update_min_ess: 3.0
+# Left / right centres keep lateral acceleration <= 3 m/s^2.
+lateral_center_ay_m_s2: 3.0

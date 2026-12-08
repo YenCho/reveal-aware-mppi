@@ -1,0 +1,140 @@
+\documentclass[10pt]{article}
+\usepackage[a4paper,margin=1.5cm,top=1.3cm,bottom=1.3cm]{geometry}
+\usepackage{kotex}
+\setmainhangulfont{Noto Serif CJK KR}
+\setsanshangulfont{Noto Sans CJK KR}
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs,tabularx,array,multirow}
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage[hidelinks]{hyperref}
+
+\pagestyle{fancy}\fancyhf{}
+\renewcommand{\headrulewidth}{0pt}
+\fancyhead[L]{\small\color{black!60}Reveal-aware MPPI 최종 보고서 \,|\, \thepage}
+\titleformat{\section}{\large\bfseries}{\thesection.}{0.4em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.4em}{}
+\titlespacing*{\section}{0pt}{7pt}{2pt}
+\titlespacing*{\subsection}{0pt}{4pt}{1pt}
+\setlength{\parindent}{0pt}\setlength{\parskip}{3pt}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\newcolumntype{P}[1]{>{\raggedright\arraybackslash}p{#1}}
+\newcommand{\pp}[1]{\textbf{#1}\ }
+\newcommand{\st}[1]{\texttt{\small #1}}
+\input{numbers.tex}
+
+\begin{document}
+
+{\LARGE\bfseries 고속도로 돌발 위험을 위한 Reveal-Aware MPPI: 최종 보고서}\\[2pt]
+{\small 2026년 12월 \quad 조연우 · 권준형 (Team MPPIlot) \quad Smart Autonomous Driving System Control \quad CARLA 0.9.16 \quad 코드: \st{github.com/YenCho/reveal-aware-mppi}}
+
+\pp{결정.}
+설계 문서(\st{design\_doc/v1\_submit}, 11월 11일)에서 결과를 보기 전에 고정한 기준에 따라 \textbf{B1을 유지한다}(\st{keep\_b1}).
+Town13 잠긴 test 1,080 run(120 장면 $\times$ seed 3 $\times$ B1·L1·L2)에서 L1은 H1 본선의 도로 이탈을 29에서 17 run으로 줄였다. 그러나 H1 충돌 개선을 입증하지 못했고(3승 2패 32무, 단측 부호검정 $p=0.50$), 완주(44 $\to$ 15 run)와 지연(p99 49.3 $\to$ 69.3\,ms) 기준에서 탈락했다. 학습형 L2도 B1을 이기지 못했다.
+도로 이탈 \NDep 건은 모두 1초 이상 \st{INFEASIBLE}이 이어진 뒤, harness의 대체 동작(조향 유지 최대 제동)에서 나왔다.
+
+\section{네 질문의 최종 답과 이유}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}P{1.9cm} L L@{}}
+\toprule
+질문 & 최종 답 & 이유 \\
+\midrule
+What data? & CARLA 0.9.16 합성 장면. Town12에서 train 400·dev 80, 처음 보는 Town13에서 test 120(H1 본선·H2a 합류·H2b 진출 각 40). 회피 가능 라벨(78/120)은 어떤 제어기도 돌리기 전에 고정했다. highD·exiD 실제 궤적은 가설 A(등속 예측) 검증에만 썼다. & 실제 데이터에는 정지 장애물이 갑자기 보이는 순간이 거의 없다. reveal 시점과 TTC를 통제하려면 합성 장면이 필요하고, 맵을 나눠야 처음 보는 도로에서 시험할 수 있다. \\
+What model? & \textbf{B1 유지}. B1은 Bertipaglia et al.(2025)의 4기동(keep·brake·left·right) 고정 배분 MPPI. 후보 L1은 B1에 계획 무효 감지(비용 2배·충돌 경로·유효 후보 10\% 미만·ESS 붕괴), 중심 리셋, 3주기 2배 확장, ESS 기반 배분(기동당 최소 8)을 더했다. L2는 B1의 기동 중심을 MLP로 예측한다. & 사전 기준에서 L1과 L2 모두 탈락했다(2절). dev 맵에서 순수 MPPI(B0)의 H1 충돌이 15 run, B1이 2 run이라 B1을 기준선으로 삼았다. \\
+Trained how? & L1은 학습하지 않는다. 임계값은 Town12 dev에서만 조정하고 test 전에 고정했다. L2는 Town12의 CEM 교사 경로로 2층 MLP를 오프라인 학습했다. & M0에서 가설 C가 불성립해(L1의 회피 가능 dev 충돌 0 $<$ 5) L2를 판정 경로에서 뺐고, Town13에서는 확인용 비교로만 돌렸다. \\
+Validated how? & Town13 120 장면 $\times$ seed 101/202/303. 상황(family)별 기준을 섞지 않고 판정한다. 충돌은 회피 가능 장면 단위 단측 부호검정(5\%), 도로 이탈 0, 완주는 B1 이상, p99 $\le$ 50\,ms·마감 초과 $\le$ 1\%. 충돌은 CARLA 충돌 센서로 센다. & 같은 장면의 run은 서로 상관되므로 장면을 표본 단위로 삼았다. planner 자신의 예측이 아니라 시뮬레이터가 충돌을 판정해야 공정하다. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{정량 결과 (Town13 잠긴 test)}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}l l r r r r r L@{}}
+\toprule
+Family (회피 가능) & 제어기 & 회피 가능 충돌 & 부호검정 W/L/T ($p$) & 이탈 & 완주 & p50 / p99 [ms] & 기준 \\
+\midrule
+\multirow{3}{*}{H1 (37/40)} & B1 & 5 & -- & 29 & 44 & 31.3 / 49.3 & 기준선 \\
+ & L1 & 5 & 3/2/32 (0.50) & \textbf{17} & 15 & 37.5 / 69.3 & 충돌·이탈·완주·지연 실패 \\
+ & L2 & 5 & 2/2/33 (1.00) & 35 & 43 & 31.8 / 59.8 & 실패 \\
+\midrule
+\multirow{3}{*}{H2a (13/40)} & B1 & 3 & -- & 43 & 0 & 32.2 / 40.7 & 기준선 \\
+ & L1 & 3 & 0/0/13 (1.00) & 43 & 0 & 32.5 / 42.4 & 이탈만 실패 \\
+ & L2 & 3 & 0/0/13 (1.00) & 42 & 0 & 32.5 / 41.5 & 이탈만 실패 \\
+\midrule
+\multirow{3}{*}{H2b (28/40)} & B1 & 0 & -- & 5 & 3 & 33.3 / 42.5 & 기준선 \\
+ & L1 & 0 & 0/0/28 (1.00) & 9 & 3 & 38.8 / 43.9 & 이탈만 실패 \\
+ & L2 & 0 & 0/0/28 (1.00) & 4 & 0 & 33.3 / 42.6 & 이탈·완주 실패 \\
+\bottomrule
+\end{tabularx}
+\end{center}
+\vspace{-4pt}
+{\small 이탈·완주는 run 수(family당 120 run). 출처: \st{outputs/stage2/stage4\_gate\_report.json}, \st{stage4\_l2\_gate\_report.json}.}
+
+\textbf{표본 충분성.} H1에서 결과가 갈린 회피 가능 장면은 5개로, 설계 문서가 요구한 최소 8개에 못 미쳤다. 그래서 설계 문서 문구대로 ``이 표본으로는 개선을 입증하지 못했다''고 보고한다. ``L1이 효과가 없다''는 뜻은 아니다.
+L1의 이탈 감소는 완주 감소와 함께 나타났다. L1이 장애물 앞에서 더 자주 멈추기 때문이다.
+H1 마감 초과의 79\%(114/144)는 한 장면(\st{test-h1-011})에서 나왔다. 이 장면을 빼면 L1의 p99는 44.3\,ms다. 다만 L1의 기본 주기 비용(p50)이 B1보다 6.2\,ms 커서 여유가 작다.
+
+\section{정성 결과 (위에서 본 폐루프 영상)}
+같은 장면과 seed를 상공 카메라와 매 주기 기록을 붙여 다시 실행했다. 재실행은 PhysX 잡음 때문에 잠긴 결과와 항상 같지는 않아서, B1과 L1이 모두 잠긴 결과와 같은 쌍만 썼다. 판정에는 잠긴 기록만 쓴다.
+\begin{center}
+\includegraphics[width=0.92\textwidth]{fig/bev_final_frames.jpg}
+\end{center}
+\vspace{-6pt}
+{\small 마지막 프레임(왼쪽 B1, 오른쪽 L1, 색은 매 주기 상태: 초록 \st{OK}, 노랑 \st{VERIFIED\_STOP}, 빨강 \st{INFEASIBLE}).
+(1) \st{test-h1-023} s303: B1 이탈, L1 회피 통과(잠긴 기록 B1 이탈 3/3, L1 0/3).
+(2) \st{test-h1-014} s202: B1 이탈, L1 정지(B1 3/3, L1 0/3).
+(3) \st{test-h2b-026} s303, 실패 사례: B1은 \st{VERIFIED\_STOP}으로 정지, L1은 \st{INFEASIBLE} 22주기 뒤 이탈.
+GIF: \st{outputs/gifs/}.}
+
+\section{실패 원인}
+\pp{새 실패 22 run 전수 검토.} B1은 통과하고 L1이 실패한 22 run 중 17 run이 같은 패턴이었다. L1이 \st{OK}를 유지하다가 \st{VERIFIED\_STOP} 없이 \st{INFEASIBLE}로 떨어지고, harness가 꺾인 조향 그대로 제동해 곡선에서 이탈했다. 나머지는 마감 초과 연쇄(3), 늦은 전환(1), 경사 램프의 기울기 한계(1)였다.
+
+\pp{이탈은 1초 이상의 대체 제동 뒤에만 생긴다.} 잠긴 1,080 run 중 \st{INFEASIBLE}이 20주기(1\,s) 미만인 \NShort run에서 이탈은 0건이었다. 이탈 \NDep 건은 모두 20주기 이상이었고, B1·L1·L2에서 똑같았다. 매 주기 기록으로 다시 보면 연속 \st{INFEASIBLE}은 계산 시간 부족이 아니었다. 정지 증명을 시도했지만 실패한 주기가 B1 \FailShareBone\%, L1 \FailShareLone\%였다. 그 상태에서 정지까지 검증되는 제동 계획 자체가 없었다는 뜻이다.
+
+\pp{L1이 새로 실패한 이유는 더 큰 회피다.} 새 실패 \NFail 쌍에서 한 run의 최대 방향 변화 중앙값은 B1 \YawFailB°, L1 \YawFailL°였다. 이 회피가 성공하면 B1이 이탈한 장면을 살리지만(새 성공 \NFix 쌍), 중간에 끊기면 꺾인 채로 대체 제동에 들어가 이탈한다. reveal 1\,s 뒤 속도는 두 쌍 모두 비슷했다(B1 \VFailB, L1 \VFailL\,m/s). 그래서 L1이 덜 제동해서 실패한 것은 아니다.
+
+\pp{잡음.} 새 실패 쌍을 다시 돌렸을 때 L1의 실패가 재현된 것은 \ReproFailL/\NFail 쌍뿐이었다. 장면당 seed 3개로는 제어기 간 차이를 가르기에 부족했다.
+\begin{center}
+\includegraphics[width=0.49\textwidth]{fig/timeline_h1023_s303.pdf}\hfill
+\includegraphics[width=0.49\textwidth]{fig/timeline_h2b026_s303.pdf}
+\end{center}
+\vspace{-6pt}
+{\small 매 주기 속도와 상태. 왼쪽 \st{test-h1-023}: B1은 \st{INFEASIBLE}로 이탈, L1은 \st{OK}로 통과. 오른쪽 \st{test-h2b-026}: B1은 \st{VERIFIED\_STOP}으로 정지, L1은 \st{INFEASIBLE}로 이탈.}
+
+\section{후속 실험: 이탈 원인 가설 두 개 (모두 기각)}
+잠긴 판정 이후의 실험이다. 판정을 바꾸지 않으며, 조정은 Town12 dev에서만 했다.
+
+\pp{가설 1: 한쪽 기동의 후보가 전부 죽으면 다시 나오지 않아 크게 꺾인다.} 0.25\,s 동안 살아남은 후보가 없는 기동의 중심을 리셋하고, 가중치 쏠림과 좌우 기동의 횡가속도(3\,m/s$^2$)를 제한했다(\st{configs/l1\_recover*.yaml}, 기본값은 꺼짐). 장치는 매 run 작동했다. 하지만 L1이 새로 실패한 \HypOneN run을 다시 돌렸을 때 실패는 원래 \HypOneBase, 회복 \HypOneRec, 회복+마진 \HypOneRecM run이었다. 원래 L1의 재실행부터 \HypOneN 중 \HypOneBase 로 잡음이 커서, 1 run 차이는 의미가 없다. \textbf{기각.}
+
+\pp{가설 2: 차량 모델이 실제 차와 다르다.} Stage 1에서는 제동과 조향을 따로만 보정했다. 그래서 조향을 고정한 채 제동하는 시험 86회를 CARLA에서 새로 했다. 조향이 클 때 모델(마찰 0.95)은 실제보다 덜 돈다고 예측했다. 0.5\,s 방향 오차 RMS는 \GripRmsCfg° 였고, 마찰 1.7에서 \GripRmsFit°로 가장 작았다. 즉 실제 차의 접지력이 모델보다 높았다. 그러나 이 값으로 보정하고 Town12 dev 80 장면을 다시 돌리자 이탈은 B1 \GripDevBzero $\to$ \GripDevBfit, L1 \GripDevLzero $\to$ \GripDevLfit run이었다. 같은 조건 재실행 간 차이와 같은 크기다. 실패 장면(\st{test-h2b-026} s303)은 보정 후 3번 중 2번 멈췄다. \textbf{기각.} 남은 이탈의 원인은 아직 확정하지 못했다. 다만 대체 동작이 공통 경로라는 점은 그대로다.
+
+\section{설계 문서 대비 최종 정리}
+\begin{center}\small
+\begin{tabularx}{\textwidth}{@{}P{2.9cm} L L@{}}
+\toprule
+분류 & 설계 문서(v1\_submit) & 실제와 이유 \\
+\midrule
+Kept & family별 기준, 장면 단위 부호검정, 사전 라벨, 120 장면 $\times$ seed 3, 채택 경계 & 그대로 실행했다. 결정은 \st{keep\_b1}. \\
+Criterion change & L2는 가설 C가 성립할 때만 진행 & M0에서 탈락시켰고 확인용 비교로만 돌렸다. 판정에는 넣지 않았다. \\
+Criterion change & 평면 어댑터 기울기 2° & 램프 경사와 급제동 피치 때문에 실행기에서 10°로 완화했다. \\
+Assumption wrong & 가설 A: 등속 예측 오차 p95(1\,s) $\le$ 0.5\,m & highD에서 H1은 0.36\,m로 성립했다. exiD에서 H2a 1.09\,m, H2b 0.73\,m로 불성립했다. 합류·진출에서는 다른 차가 차로를 바꾸며 가감속하기 때문이다. 사전 규칙대로 H2 검사 범위를 측정 오차만큼 키웠다. \\
+Code $\ne$ document & M0 규칙: 실제 데이터와 CARLA dev 중 큰 오차로 판단 & M0 기록은 CARLA dev의 H1 오차(p95 최대 1.81\,m)로 H1 확대도 요구했다. 그러나 실행기는 실제 데이터 결과만 읽어 H1은 확대 없이 시험됐다. 영향은 측정하지 않았다. \\
+Assumption wrong & 가설 D: CARLA 입출력 포함 50\,ms(M0 dev p99 46.1\,ms) & test H1에서 L1 p99 69.3\,ms. dev의 여유가 처음 보는 맵으로 이어지지 않았다. \\
+Assumption wrong & dev의 L1 우세가 test에서도 유지(dev H1 충돌 B1 2, L1 0) & test H1은 3승 2패. 결과가 갈린 장면 수가 부족했다. \\
+Assumption wrong & 차량 모델(Stage 1 단독 보정)이 폐루프에 충분 & 제동+조향 복합 상황에서 실제 접지력이 더 높았다(5절). 보정해도 결과는 잡음 범위였다. \\
+Spec defect & 도로 이탈 0, \st{INFEASIBLE} 시 최대 제동·조향 속도 0 & 이탈 \NDep 건이 모두 이 대체 동작 뒤였고, B1도 H1에서 29 run 이탈했다. 이 명세 아래서는 어떤 제어기도 이탈 0을 지키기 어렵다. 대체 동작을 차로 추종 제동으로 정했어야 했다. \\
+Implementation defect & 라벨러가 찾은 경로를 CARLA에서 재생 & 개루프 재생이 실패해 유계 피드백 추종으로 고쳤다. 이후 재생 검증 100\%. \\
+\bottomrule
+\end{tabularx}
+\end{center}
+
+\section{한계, 다음 단계, 재현}
+\pp{주장 범위.} 스크립트된, 반응하지 않는 교통에서 B1 대비 상대 비교만 주장한다. 실제 교통으로 일반화하지 않는다.
+
+\pp{다음 단계.} (1) 대체 동작을 차로 추종 제동으로 바꾼 뒤 B1과 L1을 다시 비교한다. (2) L1이 회피하는 동안에도 정지 증명이 가능한 속도 여유를 둔다. (3) L1의 기본 주기 비용 +6.2\,ms를 줄인다.
+
+\pp{재현.} 깨끗한 체크아웃에서 \st{bash reproduce.sh} 한 명령이 잠긴 기록으로부터 판정표(1·2절), 보고서 수치, 그림, GIF를 다시 만든다. CARLA 재실행은 \st{bash reproduce.sh --carla}(GPU 필요)이다. 자세한 내용은 저장소 README를 참고한다.
+
+\end{document}

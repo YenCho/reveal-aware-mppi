@@ -1,0 +1,17 @@
+{
+  "split": "dev",
+  "shared_args": ["--network", "graph", "--traffic", "0", "--scene-seed", "7",
+                  "--steps", "600", "--hazard-time", "0.45", "--no-lane-markings"],
+  "scenes": [
+    {"id": "h2-merge-control", "parent_root_id": "h2-merge",
+      "args": ["--scenario", "merge", "--interchange", "A_to_B", "--junction-hazard",
+        "--initial-speed", "14", "--target-speed", "14", "--omit-junction-hazard"]},
+    {"id": "h2-diverge-control", "parent_root_id": "h2-diverge",
+      "args": ["--scenario", "diverge", "--interchange", "A_to_B", "--junction-hazard",
+        "--initial-speed", "16", "--target-speed", "16", "--omit-junction-hazard"]},
+    {"id": "h2-merge", "args": ["--scenario", "merge", "--interchange", "A_to_B", "--junction-hazard",
+      "--initial-speed", "14", "--target-speed", "14"]},
+    {"id": "h2-diverge", "args": ["--scenario", "diverge", "--interchange", "A_to_B", "--junction-hazard",
+      "--initial-speed", "16", "--target-speed", "16"]}
+  ]
+}

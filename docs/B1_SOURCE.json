@@ -1,0 +1,181 @@
+{
+  "source_archive": "B1_reproduction_v0.4.zip",
+  "source_archive_sha256": "5a05a27f2d100f605330d85cf2d597b4b22293e47e99998414406fd3d1db5bb0",
+  "source_root": "B1_reproduction_v0.4",
+  "source_version": "0.4.0",
+  "scope": "Archive provenance for originally imported B1 files: sha256/original_sha256 are archive bytes; current_sha256 records the current checkout snapshot. Project extensions and CARLA adapters are documented separately; this is not a sealed evaluation source-set lock.",
+  "files": [
+    {
+      "source_path": "src/highway_mppi/__init__.py",
+      "project_path": "src/highway_mppi/__init__.py",
+      "sha256": "df9d57ce3322217fb5aa2e82dc4edc8ec8336a47728d76ce2e0bfe4034d31944",
+      "original_sha256": "df9d57ce3322217fb5aa2e82dc4edc8ec8336a47728d76ce2e0bfe4034d31944",
+      "current_sha256": "df9d57ce3322217fb5aa2e82dc4edc8ec8336a47728d76ce2e0bfe4034d31944",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/anytime.py",
+      "project_path": "src/highway_mppi/anytime.py",
+      "sha256": "8a3024674fee9cd86ed822c484ca406c11a421b8116c1c64a704a15e40e8a2be",
+      "original_sha256": "8a3024674fee9cd86ed822c484ca406c11a421b8116c1c64a704a15e40e8a2be",
+      "local_change": "Shared continuation predicate, candidate accounting, validation telemetry and bounded retained-plan attribution.",
+      "current_sha256": "79bc223d95d132ecc554cc70f96f95a7774e2f96fe873cd2f1a93808d754b5a3",
+      "locally_modified": true
+    },
+    {
+      "source_path": "src/highway_mppi/budget.py",
+      "project_path": "src/highway_mppi/budget.py",
+      "sha256": "c9f01317688cdff378b95ca69529ea26184babfbb4946b8218a26ea6a7b74027",
+      "original_sha256": "c9f01317688cdff378b95ca69529ea26184babfbb4946b8218a26ea6a7b74027",
+      "current_sha256": "c9f01317688cdff378b95ca69529ea26184babfbb4946b8218a26ea6a7b74027",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/config.py",
+      "project_path": "src/highway_mppi/config.py",
+      "sha256": "b1555273ce09f92cd7a928419047d1acbc60eb90472fdc34bf6f27aad9ade553",
+      "original_sha256": "b1555273ce09f92cd7a928419047d1acbc60eb90472fdc34bf6f27aad9ade553",
+      "current_sha256": "512da9dd9d6f41ba5c0096f3a1481e4776b74ed4b2fdbbfcc209523c2048de59",
+      "locally_modified": true
+    },
+    {
+      "source_path": "src/highway_mppi/costs.py",
+      "project_path": "src/highway_mppi/costs.py",
+      "sha256": "d6d3cf755ec20df45a9af4b720f5076abf588f213d80c153bc8cf2952ba68127",
+      "original_sha256": "d6d3cf755ec20df45a9af4b720f5076abf588f213d80c153bc8cf2952ba68127",
+      "current_sha256": "d6d3cf755ec20df45a9af4b720f5076abf588f213d80c153bc8cf2952ba68127",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/devices.py",
+      "project_path": "src/highway_mppi/devices.py",
+      "sha256": "ea63897abfffebb44e633df7a23cc59bcfe5bb95ed38764052c53b232ec06feb",
+      "original_sha256": "ea63897abfffebb44e633df7a23cc59bcfe5bb95ed38764052c53b232ec06feb",
+      "current_sha256": "ea63897abfffebb44e633df7a23cc59bcfe5bb95ed38764052c53b232ec06feb",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/dynamics.py",
+      "project_path": "src/highway_mppi/dynamics.py",
+      "sha256": "6306964e38c3589785655cf6c3480e720e70aa729c535aeefb4f6970ba8c251a",
+      "original_sha256": "6306964e38c3589785655cf6c3480e720e70aa729c535aeefb4f6970ba8c251a",
+      "current_sha256": "6306964e38c3589785655cf6c3480e720e70aa729c535aeefb4f6970ba8c251a",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/execution_history.py",
+      "project_path": "src/highway_mppi/execution_history.py",
+      "sha256": "242a56d58a6c33c516ed950856ddc6c35e3c57dc83218ad7af41bcbbf6f19364",
+      "original_sha256": "242a56d58a6c33c516ed950856ddc6c35e3c57dc83218ad7af41bcbbf6f19364",
+      "current_sha256": "6b32f7ccca796779dfc004ac0dc80501b7f8af837ed429b56984fae4a7e8e198",
+      "locally_modified": true,
+      "local_change": "Track remaining learned controls when validating a previous plan; exclude common braking extension after exhaustion."
+    },
+    {
+      "source_path": "src/highway_mppi/modes.py",
+      "project_path": "src/highway_mppi/modes.py",
+      "sha256": "0d08c4b7aec7ffe48aa922f23aac3c0d4a8410eb6f8435a816a21d9e4f4dc3e9",
+      "original_sha256": "0d08c4b7aec7ffe48aa922f23aac3c0d4a8410eb6f8435a816a21d9e4f4dc3e9",
+      "current_sha256": "2f03476708468ee8b87724131d91fca456217c1849f570cfe21d368c541815d7",
+      "locally_modified": true,
+      "local_change": "Use one start/continuation predicate in sampling, teacher and evaluation."
+    },
+    {
+      "source_path": "src/highway_mppi/planner.py",
+      "project_path": "src/highway_mppi/planner.py",
+      "sha256": "b25788e93e8d4041d14687bd71618d5c1c4afb7d297636f64789edb6b35e23eb",
+      "original_sha256": "b25788e93e8d4041d14687bd71618d5c1c4afb7d297636f64789edb6b35e23eb",
+      "current_sha256": "b25788e93e8d4041d14687bd71618d5c1c4afb7d297636f64789edb6b35e23eb",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/seeds.py",
+      "project_path": "src/highway_mppi/seeds.py",
+      "sha256": "0f3faa8f031d0b201d5e4b9f0abecd5955a932df73bc54958b8577afd99391ee",
+      "original_sha256": "0f3faa8f031d0b201d5e4b9f0abecd5955a932df73bc54958b8577afd99391ee",
+      "current_sha256": "0f3faa8f031d0b201d5e4b9f0abecd5955a932df73bc54958b8577afd99391ee",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/types.py",
+      "project_path": "src/highway_mppi/types.py",
+      "sha256": "fa226739eaacf8e345cb5fa7c54ada48451f41aa440c01f523c5d952e6d61ddd",
+      "original_sha256": "fa226739eaacf8e345cb5fa7c54ada48451f41aa440c01f523c5d952e6d61ddd",
+      "current_sha256": "fa226739eaacf8e345cb5fa7c54ada48451f41aa440c01f523c5d952e6d61ddd",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/validation.py",
+      "project_path": "src/highway_mppi/validation.py",
+      "sha256": "b6a20fe996adfcf4cb926baff72751135a92da40a1782a6564ab7e1de35acb6d",
+      "original_sha256": "b6a20fe996adfcf4cb926baff72751135a92da40a1782a6564ab7e1de35acb6d",
+      "current_sha256": "07cb4ed0648337194e1c7ac4acc07834bce910b310efd4f801ee03e23de42611",
+      "locally_modified": true,
+      "local_change": "Expose nominal and alternate braking trajectories for the complete visibility proof."
+    },
+    {
+      "source_path": "src/highway_mppi/carla_adapter.py",
+      "project_path": "src/highway_mppi/carla_adapter.py",
+      "sha256": "1497adb1fcd0a12925ce08b88c8a21d30e75bc4dfc29855bf6796ef7d9c3c303",
+      "original_sha256": "1497adb1fcd0a12925ce08b88c8a21d30e75bc4dfc29855bf6796ef7d9c3c303",
+      "current_sha256": "1497adb1fcd0a12925ce08b88c8a21d30e75bc4dfc29855bf6796ef7d9c3c303",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/carla_check.py",
+      "project_path": "src/highway_mppi/carla_check.py",
+      "sha256": "4de1d9714bfbd03e1dc216bd913a0d38d223c890f917115d0dd8c0ad6837a65e",
+      "original_sha256": "4de1d9714bfbd03e1dc216bd913a0d38d223c890f917115d0dd8c0ad6837a65e",
+      "current_sha256": "4de1d9714bfbd03e1dc216bd913a0d38d223c890f917115d0dd8c0ad6837a65e",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/cpu/__init__.py",
+      "project_path": "src/highway_mppi/cpu/__init__.py",
+      "sha256": "86f207e5b27909ed4b25c8dcc9010490abf915109514b6215515905ef24a6ce2",
+      "original_sha256": "86f207e5b27909ed4b25c8dcc9010490abf915109514b6215515905ef24a6ce2",
+      "current_sha256": "86f207e5b27909ed4b25c8dcc9010490abf915109514b6215515905ef24a6ce2",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/cpu/kernel.py",
+      "project_path": "src/highway_mppi/cpu/kernel.py",
+      "sha256": "4320c0916d4c3ef40e0950377f12f27bd172383bd583e2c59c1d60c376c5f441",
+      "original_sha256": "4320c0916d4c3ef40e0950377f12f27bd172383bd583e2c59c1d60c376c5f441",
+      "current_sha256": "4320c0916d4c3ef40e0950377f12f27bd172383bd583e2c59c1d60c376c5f441",
+      "locally_modified": false
+    },
+    {
+      "source_path": "src/highway_mppi/_native/cpu_kernel.cpp",
+      "project_path": "src/highway_mppi/_native/cpu_kernel.cpp",
+      "sha256": "36d9c101b23c4ad94dc144368172ad00e67533e25f16ce69e7e0902c5fd5c465",
+      "original_sha256": "36d9c101b23c4ad94dc144368172ad00e67533e25f16ce69e7e0902c5fd5c465",
+      "current_sha256": "36d9c101b23c4ad94dc144368172ad00e67533e25f16ce69e7e0902c5fd5c465",
+      "locally_modified": false
+    },
+    {
+      "source_path": "configs/cpu_v1.yaml",
+      "project_path": "configs/b1_cpu.yaml",
+      "sha256": "daeee22af25dd638968dda4692241711b4d11a8f2ae168fa4e05dcb90fb90149",
+      "original_sha256": "daeee22af25dd638968dda4692241711b4d11a8f2ae168fa4e05dcb90fb90149",
+      "current_sha256": "5fbc98581bf39394992ec62ced3c615c11a21b53d74eab37028264bde89c7c5a",
+      "locally_modified": true,
+      "local_change": "Development CARLA delayed/weak braking proof parameters added to the reference CPU configuration."
+    },
+    {
+      "source_path": "scripts/build_kernel.py",
+      "project_path": "scripts/b1/build_kernel.py",
+      "sha256": "a41b34fc7595480bed8e54961483a22fcb457ef5bfdf9762930e276000f9240b",
+      "original_sha256": "a41b34fc7595480bed8e54961483a22fcb457ef5bfdf9762930e276000f9240b",
+      "current_sha256": "1e425f0a663514fdee20a81fadf1d2c6ef52f46048cbf95f12ba3b13e9762929",
+      "locally_modified": true,
+      "compatibility_path": "scripts/build_b1_kernel.py",
+      "local_change": "Canonical scripts/b1 location and callable argv used by the pilot; legacy script remains an alias."
+    }
+  ],
+  "review_archive": {
+    "filename": "mppilot_code_review_2026-11-18.zip",
+    "sha256": "edb994b622aa6355657f762a62e5786711c27b371cb4f4608ae907469300a1f4"
+  },
+  "current_snapshot_date": "2026-11-18"
+}

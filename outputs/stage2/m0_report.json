@@ -1,0 +1,20 @@
+{
+  "hypothesis_a_holds_by_family": {
+    "H1": false,
+    "H2a": false,
+    "H2b": false
+  },
+  "enlarge_footprint_families": [
+    "H1",
+    "H2a",
+    "H2b"
+  ],
+  "b1_escape_within_3_cycles_fraction": 0.9361702127659575,
+  "hypothesis_b_holds": true,
+  "l1_contact_avoidable_scenes": 0,
+  "hypothesis_c_holds": false,
+  "dev_latency_p99_ms": 46.12422,
+  "hypothesis_d_holds": true,
+  "recommended_samples": 512,
+  "next_action": "freeze_l1_drop_l2_proceed_stage4"
+}

@@ -1,0 +1,39 @@
+{
+  "blueprint": "vehicle.lincoln.mkz_2020",
+  "source_calibration": "experiments/stage1/results/calibration_Town12.json",
+  "carla_version": "0.9.16",
+  "mass_kg": 1696.0,
+  "wheelbase_m": 2.860354668564704,
+  "footprint_m": {
+    "length_m": 4.89238166809082,
+    "width_m": 1.8367133140563965
+  },
+  "footprint_readback_tolerance_m": 0.005,
+  "front_max_steer_rad": 1.0241566957165624,
+  "wheel_max_steer_deg": 69.99999237060547,
+  "steering_curve_kmh": [
+    [0.0, 1.0],
+    [20.0, 0.9],
+    [60.0, 0.8],
+    [120.0, 0.7]
+  ],
+  "braking_response": {
+    "delay_s": 0.11,
+    "deceleration_m_s2": 7.59
+  },
+  "alternative_braking_profiles": {
+    "nominal_25mps": {
+      "delay_s": 0.101,
+      "deceleration_m_s2": 7.72
+    },
+    "doc_pre_calibration": {
+      "delay_s": 0.1,
+      "deceleration_m_s2": 8.0
+    }
+  },
+  "actuation": {
+    "throttle_acceleration_m_s2": 4.8,
+    "brake_acceleration_m_s2": 7.72,
+    "coast_law_note": "steady decel approx 2.9 + 4.8*brake m/s^2 at 20-25 m/s"
+  }
+}

@@ -1,0 +1,322 @@
+[
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": -0.06,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_000.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": 0.06,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_001.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": -0.06,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_002.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": 0.06,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_003.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": -0.1,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_004.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": 0.1,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_005.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": -0.1,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_006.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": 0.1,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_007.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": -0.15,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_008.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": 0.15,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_009.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": -0.15,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_010.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": 0.15,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_011.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": -0.22,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_012.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": 0.22,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_013.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": -0.22,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_014.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 12,
+  "ay_target": null,
+  "steer": 0.22,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_015.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": -0.06,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_016.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": 0.06,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_017.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": -0.06,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_018.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": 0.06,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_019.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": -0.1,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_020.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": 0.1,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_021.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": -0.1,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_022.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": 0.1,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_023.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": -0.15,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_024.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": 0.15,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_025.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": -0.15,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_026.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": 0.15,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_027.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": -0.22,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_028.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": 0.22,
+  "brake": 0.0,
+  "dur": 3.5,
+  "csv": "trial_029.csv",
+  "abort": "collision with static.guardrail"
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": -0.22,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_030.csv",
+  "abort": null
+ },
+ {
+  "kind": "turn_brake_large",
+  "v0": 15,
+  "ay_target": null,
+  "steer": 0.22,
+  "brake": 1.0,
+  "dur": 3.5,
+  "csv": "trial_031.csv",
+  "abort": "collision with static.guardrail"
+ }
+]

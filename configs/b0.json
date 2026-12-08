@@ -1,0 +1,5 @@
+{
+  "samples": 64,
+  "chunk_size": 32,
+  "seed": 101
+}

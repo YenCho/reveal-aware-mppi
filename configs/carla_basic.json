@@ -1,0 +1,15 @@
+{
+  "host": "127.0.0.1",
+  "port": 2000,
+  "timeout": 60.0,
+  "map": null,
+  "xodr": "../maps/highway_3lane.xodr",
+  "vehicle": "vehicle.lincoln.mkz_2020",
+  "spawn_point": 0,
+  "spawn_waypoint": {"road_id": 1, "lane_id": -2, "s": 50.0, "z_offset": 0.5},
+  "fixed_delta_seconds": 0.05,
+  "max_substep_delta_time": 0.005,
+  "max_substeps": 10,
+  "weather": "ClearNoon",
+  "follow_spectator": true
+}

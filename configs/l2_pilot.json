@@ -1,0 +1,5 @@
+{
+  "capture": {"groups": 6, "snapshots": 2},
+  "teacher": {"samples": 64, "iterations": 3},
+  "training": {"epochs": 300}
+}
