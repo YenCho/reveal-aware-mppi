@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Reproduce the final report's quantitative tables, figures, clips and GIFs with one command.
+# Reproduce the quantitative tables, trace analysis, follow-up summaries and BEV clips with one command.
 #
 #   bash reproduce.sh           # from the locked logs (in git) + recorded runs (release asset, ~160 MB)
 #   bash reproduce.sh --carla   # additionally re-record the clip scenes in CARLA 0.9.16 (GPU, ~1 h)
@@ -15,7 +15,7 @@ CARLA=0; [ "${1:-}" = "--carla" ] && CARLA=1
 step() { printf '\n\033[1m== %s\033[0m\n' "$*"; }
 need() { command -v "$1" >/dev/null || { echo "missing required tool: $1 ($2)"; exit 1; }; }
 
-step "1/7  Python environment"
+step "1/6  Python environment"
 need ffmpeg "renders clips and GIFs"
 need c++ "builds the C++17 rollout kernel"
 [ -x .venv/bin/python ] || "${PYTHON:-python3}" -m venv .venv
@@ -26,11 +26,11 @@ for f in /usr/share/fonts/truetype/dejavu/DejaVuSans.ttf /usr/share/fonts/truety
   [ -f "$f" ] || { echo "missing font $f (apt install fonts-dejavu fonts-nanum)"; exit 1; }
 done
 
-step "2/7  C++ kernel and unit tests"
+step "2/6  C++ kernel and unit tests"
 "$P" scripts/b1/build_kernel.py
 "$P" -m pytest -q tests
 
-step "3/7  Gates and M0 decision from the locked logs"
+step "3/6  Gates and M0 decision from the locked logs"
 mkdir -p outputs/reproduced
 "$P" -m scripts.stage2.run_stage2 evaluate-m0 --runs outputs/stage2/stage2_dev_runs.jsonl \
     --labels outputs/stage2/dev_labels.json --out outputs/reproduced/m0_report.json >/dev/null
@@ -40,7 +40,7 @@ for c in l1 l2; do
 done
 "$P" tools/print_tables.py
 
-step "4/7  Recorded runs (per-cycle traces and BEV frames)"
+step "4/6  Recorded runs (per-cycle traces and BEV frames)"
 if [ ! -f outputs/.recorded_runs_ok ]; then
   ARCHIVE="${RECORDED_RUNS:-outputs/recorded_runs.tar.gz}"
   if [ ! -f "$ARCHIVE" ]; then
@@ -56,23 +56,13 @@ if [ "$CARLA" = 1 ]; then
   bash experiments/stage5/run_stage5.sh
 fi
 
-step "5/7  Trace analysis, clips and GIFs"
+step "5/6  Trace analysis and clips"
 "$P" experiments/stage5/analyze_traces.py --media outputs/stage5_media --out outputs/stage5_media/analysis.json >/dev/null
 bash tools/render_clips.sh "$P"
 
-step "6/7  Report figures, numbers and follow-up summaries"
-"$P" experiments/stage5/make_figures.py --media outputs/stage5_media --clips presentation/final/media --out design_doc/final_report/fig
-"$P" presentation/final/build/make_deck_data.py >/dev/null
+step "6/6  Follow-up summaries"
 "$P" experiments/l1_safeguards/summarize.py outputs/l1_safeguards base recover recover_margin
 "$P" experiments/stage6_grip/compare_round3.py outputs/stage6_grip
 SCORE_S=0.5 "$P" experiments/stage6_grip/analyze_grip.py experiments/stage6_grip/results/Town12_large | head -5
 
-step "7/7  Optional: report PDF and slide deck"
-if command -v tectonic >/dev/null; then
-  (cd design_doc/final_report && for r in main_ko main_en; do tectonic -X compile $r.tex >/dev/null && echo "report: design_doc/final_report/$r.pdf"; done)
-else echo "tectonic not found: skipped the report PDF (numbers are in design_doc/final_report/numbers.tex)"; fi
-if command -v node >/dev/null && command -v npm >/dev/null; then
-  (cd presentation/final/build && npm ci --silent >/dev/null && node build_deck.js && node build_deck_en.js)
-else echo "node not found: skipped the slide deck"; fi
-
-printf '\nDone. Tables above; GIFs in outputs/gifs/; figures in design_doc/final_report/fig/.\n'
+printf '\nDone. Tables above; clips (MP4 + GIF) in outputs/clips/.\n'

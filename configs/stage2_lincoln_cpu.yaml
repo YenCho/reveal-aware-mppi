@@ -1,4 +1,4 @@
-# Stage 2 configuration aligned to design_doc/v1_submit/main.tex and Stage 1
+# Stage 2 configuration aligned to design_doc/v1_submit/main.pdf and Stage 1
 # Lincoln MKZ 2020 calibration on CARLA 0.9.16 Town12 (experiments/stage1/results/calibration_Town12.json).
 # Shared across B0 (GaussianMPPI), B1 (AnytimeFourModeMPPI) and L1 (RevealAwareMPPI).
 schema_version: 1

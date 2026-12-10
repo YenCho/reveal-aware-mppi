@@ -1,6 +1,6 @@
 # Stage 4 `Town13` Locked Test Results & Failure Review (`v1_submit`)
 
-This report documents the final locked test outcome on `Town13` (`120` scenes × `3` seeds `101, 202, 303` = `1,080` runs across `B1`, frozen `L1`, and `L2` ablation; `CPU50`, `--max-steps 160`) and completes the mandatory per-run review of all `22` `newly_failing_runs` required by [`design_doc/v1_submit/main.tex`](../design_doc/v1_submit/main.tex).
+This report documents the final locked test outcome on `Town13` (`120` scenes × `3` seeds `101, 202, 303` = `1,080` runs across `B1`, frozen `L1`, and `L2` ablation; `CPU50`, `--max-steps 160`) and completes the mandatory per-run review of all `22` `newly_failing_runs` required by [`design_doc/v1_submit/main.pdf`](../design_doc/v1_submit/main.pdf).
 
 ## 1. Final Decision
 
@@ -84,7 +84,7 @@ Across all `17` non-tilt road-departure regressions (`9` in `H1`, `8` in `H2b`),
 
 ## 5. Implementation Decisions Beyond `design_doc/v1_submit`
 
-Per `Evidence` in [`design_doc/v1_submit/main.tex`](../design_doc/v1_submit/main.tex), the following code-level decisions were made during execution and are recorded here:
+Per `Evidence` in [`design_doc/v1_submit/main.pdf`](../design_doc/v1_submit/main.pdf), the following code-level decisions were made during execution and are recorded here:
 1. **Planar Tilt Envelope (`max_tilt_deg = 10.0°`)**: Relaxed from `2.0°` in the Stage 2/4 CARLA runner (`scripts/stage2/run_stage2.py`, `src/highway_mppi/carla_adapter.py`) to accommodate `Town12`/`Town13` ramp grades and hard-braking pitch while preserving `2.0°` as the unit-test default.
 2. **CARLA 0.9.16 PhysX Noise Floor**: Fresh spawns from standstill exhibit a simulator spread of `max |Δpos| = 0.13 m`, `max |Δv| = 0.46 m/s` despite bit-exact planner determinism; mitigated via paired 3-seed (`101, 202, 303`) scene evaluation.
 3. **Avoidability Replay Labeller**: Upgraded to bounded feedback tracking of the offline CEM escape trajectory so CARLA replay verifies 100% of offline-found escapes on `Town12` dev and `Town13` test.

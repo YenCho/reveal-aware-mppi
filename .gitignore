@@ -3,14 +3,6 @@
 !/outputs/stage2/
 /logs/
 /data/
-presentation/final/media/*.mp4
-presentation/final/media/*.gif
-presentation/final/media/*.jpg
-presentation/final/build/deck_data.json
-presentation/final/build/node_modules/
-presentation/final/*.pptx
-design_doc/final_report/*.aux
-design_doc/final_report/*.log
 
 # Native kernel build artifacts
 src/highway_mppi/_native/*.so
@@ -20,4 +12,3 @@ src/highway_mppi/_native/*.build.json
 .venv/
 __pycache__/
 *.py[cod]
-presentation/final/build/deck_data_en.json

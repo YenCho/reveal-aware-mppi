@@ -1,7 +1,7 @@
 """Committed Stage 2 planner contract, Lincoln MKZ calibration, and Hypothesis A margins.
 
 Implements the exact interface, priority order, failure ownership, and per-step
-footprint enlargement specified in ``design_doc/v1_submit/main.tex``:
+footprint enlargement specified in ``design_doc/v1_submit/main.pdf``:
 - Controllers: ``b0`` (GaussianMPPI), ``b1`` (AnytimeFourModeMPPI), ``l1`` (RevealAwareMPPI),
   plus ``l2`` for Stage 3 if Hypothesis C holds at M0.
 - Statuses: ``OK``, ``VERIFIED_STOP``, ``INFEASIBLE``.

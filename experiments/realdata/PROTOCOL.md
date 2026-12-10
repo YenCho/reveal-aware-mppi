@@ -3,7 +3,7 @@
 Written 2026-11-17, **before any result was computed**. Changes after the first
 run are recorded in the change log at the bottom, together with their reasons.
 
-Scope follows the design doc (`design_doc/v1_submit/main.tex`, "What data?"):
+Scope follows the design doc (`design_doc/v1_submit/main.pdf`, "What data?"):
 highD/exiD are used **only** to (1) test Hypothesis A on real trajectories and
 (2) set adjacent-traffic speed and gap ranges. They are not used for avoidance.
 Raw data stays in `data/` (git-ignored; the licence forbids redistribution). Only

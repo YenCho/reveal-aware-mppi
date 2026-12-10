@@ -1,6 +1,6 @@
 """M0 hypothesis decisions, offline escape search, and v1_submit per-family validation gates.
 
-Implements ``design_doc/v1_submit/main.tex``:
+Implements ``design_doc/v1_submit/main.pdf``:
 - Exact one-sided binomial sign test at 5% on per-scene win/loss counts (ties excluded):
   5-0, 7-1, 8-1 pass; 4-0, 8-2 fail.
 - H1 is the primary family (gain required in H1; losses <= wins in H2a and H2b).

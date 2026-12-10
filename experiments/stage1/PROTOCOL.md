@@ -3,7 +3,7 @@
 Written 2026-11-23, **before any CARLA run**. Changes after the first run go in
 the change log at the bottom with their reasons.
 
-Design doc (`design_doc/v1_submit/main.tex`), Stage 1: *connect CARLA, calibrate
+Design doc (`design_doc/v1_submit/main.pdf`), Stage 1: *connect CARLA, calibrate
 steering, braking and input delay*; "What data?": *check lane counts and ramp
 positions from each map's OpenDRIVE and use only segments that fit each family*.
 

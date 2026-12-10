@@ -32,9 +32,8 @@ Requirements: Linux, Python ≥ 3.10, a C++17 compiler, `ffmpeg`, and the DejaVu
 2. Builds the C++ rollout kernel and runs the unit tests.
 3. Recomputes the M0 decision and the per-family gate reports from the locked logs in `outputs/stage2/`, checks them against the locked copies (`MATCH`), and prints the quantitative table.
 4. Downloads the recorded re-runs (`recorded_runs.tar.gz`, about 160 MB, from the v1.0.0 release; sha256 checked). These hold the per-cycle traces and the bird's-eye-view frames.
-5. Re-runs the trace analysis and renders the closed-loop clips. The MP4s go to `presentation/final/media/` and the GIFs to `outputs/gifs/`.
-6. Regenerates the report figures and numbers (`design_doc/final_report/fig/`, `numbers.tex`) and the follow-up summaries.
-7. If `tectonic` is installed, builds the report PDFs (Korean and English). If `node` is installed, builds the slide decks (Korean and English).
+5. Re-runs the trace analysis and renders the closed-loop bird's-eye-view clips (MP4 and GIF) into `outputs/clips/`.
+6. Prints the follow-up experiment summaries.
 
 `bash reproduce.sh --carla` also re-records the clip scenes in CARLA 0.9.16. This needs a GPU, the server at `$CARLA_DIR`, and `pip install -r requirements-carla.txt` on Python 3.12.
 
@@ -64,13 +63,13 @@ On Town12 dev, B0 had 15 contact runs and B1 had 2, so B1 is the baseline.
 | `experiments/stage1/` | CARLA connection, map survey and Lincoln MKZ actuator calibration |
 | `experiments/realdata/` | Hypothesis A on highD / exiD (constant-velocity prediction error). Code and results only; raw data is not redistributed. |
 | `experiments/stage2/` | CARLA launcher used by all closed-loop runs |
-| `experiments/stage5/` | Per-cycle trace analysis, BEV clip renderer, report figures |
+| `experiments/stage5/` | Per-cycle trace analysis, BEV clip renderer |
 | `experiments/l1_safeguards/` | Follow-up hypothesis 1: dead-maneuver recovery and centre margin (`configs/l1_recover*.yaml`, off by default) |
 | `experiments/stage6_grip/` | Follow-up hypothesis 2: combined braking + cornering grip trials and planner-model fit |
 | `outputs/stage2/` | **Locked logs**: Town12 dev and Town13 test runs, avoidability labels, M0 and gate reports |
-| `design_doc/v1_submit/` | Week-4 design document (criteria fixed before results) |
+| `design_doc/v1_submit/` | Week-4 design document, PDF (criteria fixed before results) |
 | `design_doc/final_report/` | Final report, 3 pages: `main_en.pdf` (English), `main_ko.pdf` (Korean) |
-| `presentation/final/` | Slide-deck generators (`build_deck_en.js`, `build_deck.js`) and speaker scripts (`script_en.md`, `script_ko.md`) |
+| `presentation/` | Final slide decks: `MPPIlot_final_en.pptx` (English), `MPPIlot_final_ko.pptx` (Korean) |
 | `tools/` | `reproduce.sh` helpers: table printer, clip renderer |
 | `tests/` | Unit tests (planner, L1, CEM teacher, learned proposal, Stage 2 contract, dataset importers) |
 | `docs/` | Stage 2 alignment with the design document, Stage 4 failure review |
@@ -99,7 +98,7 @@ See `experiments/stage6_grip/RESULTS.md` and section 5 of the report.
 ## Report and slides
 
 - Report: [`design_doc/final_report/main_en.pdf`](design_doc/final_report/main_en.pdf) (English), [`main_ko.pdf`](design_doc/final_report/main_ko.pdf) (Korean)
-- Slides: `MPPIlot_final_en.pptx` and `MPPIlot_final_ko.pptx` are attached to the v1.0.0 release, with the clips embedded. `reproduce.sh` rebuilds both.
+- Slides: [`presentation/MPPIlot_final_en.pptx`](presentation/MPPIlot_final_en.pptx) (English), [`MPPIlot_final_ko.pptx`](presentation/MPPIlot_final_ko.pptx) (Korean), with the clips embedded
 
 ## Credits and data
 

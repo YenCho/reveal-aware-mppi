@@ -1,6 +1,6 @@
 """Stage 2/4 CLI: Town12/13 scene generation, labelling, CARLA execution, M0, and gate reporting.
 
-Aligns the highway_mppi planner stack to ``design_doc/v1_submit/main.tex``,
+Aligns the highway_mppi planner stack to ``design_doc/v1_submit/main.pdf``,
 Stage 1 Lincoln MKZ calibration (``experiments/stage1/RESULTS.md``), and
 highD/exiD real-data statistics (``experiments/realdata/RESULTS.md``).
 

@@ -1,6 +1,6 @@
 """Town12 (train/dev) and Town13 (test) scene catalogs for H1, H2a, and H2b.
 
-Implements ``design_doc/v1_submit/main.tex`` ("What data?"):
+Implements ``design_doc/v1_submit/main.pdf`` ("What data?"):
 - 400 train and 80 dev scenes on Town12; 120 test scenes (40 per family) on Town13.
 - Segments are selected from the Stage 1 OpenDRIVE survey
   (``experiments/stage1/results/map_survey_Town1{2,3}.json``).

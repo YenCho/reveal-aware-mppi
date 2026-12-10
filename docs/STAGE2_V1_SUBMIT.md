@@ -1,7 +1,7 @@
 # Stage 2 Alignment Guide (`design_doc/v1_submit`)
 
 This document links the merged `highway_mppi` planner implementation (`origin/main`) to the
-Week 4 submitted 2-page design document ([`design_doc/v1_submit/main.tex`](../design_doc/v1_submit/main.tex)),
+Week 4 submitted 2-page design document ([`design_doc/v1_submit/main.pdf`](../design_doc/v1_submit/main.pdf)),
 Stage 1 Lincoln MKZ calibration ([`experiments/stage1/RESULTS.md`](../experiments/stage1/RESULTS.md)),
 and `highD`/`exiD` trajectory analysis ([`experiments/realdata/RESULTS.md`](../experiments/realdata/RESULTS.md)).
 
