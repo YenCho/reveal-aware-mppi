@@ -68,7 +68,7 @@ On Town12 dev, B0 had 15 contact runs and B1 had 2, so B1 is the baseline.
 | `experiments/stage6_grip/` | Follow-up hypothesis 2: combined braking + cornering grip trials and planner-model fit |
 | `outputs/stage2/` | **Locked logs**: Town12 dev and Town13 test runs, avoidability labels, M0 and gate reports |
 | `design_doc/v1_submit/` | Week-4 design document, PDF (criteria fixed before results) |
-| `design_doc/final_report/` | Final report, 3 pages: `main_en.pdf` (English), `main_ko.pdf` (Korean) |
+| `design_doc/final_report/` | Final report, 5 pages (pp. 1-2: week-4 design document; pp. 3-5: results and analysis): `main_en.pdf` (English), `main_ko.pdf` (Korean) |
 | `presentation/` | Final slide decks: `MPPIlot_final_en.pptx` (English), `MPPIlot_final_ko.pptx` (Korean) |
 | `tools/` | `reproduce.sh` helpers: table printer, clip renderer |
 | `tests/` | Unit tests (planner, L1, CEM teacher, learned proposal, Stage 2 contract, dataset importers) |
